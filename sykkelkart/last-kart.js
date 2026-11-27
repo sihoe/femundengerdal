@@ -5,7 +5,7 @@ if(!mount||mount.dataset.loading==='true'||mount.querySelector('#fe-cycle-map'))
 const src=document.currentScript?.src;
 const base=new URL(mount.dataset.base||'.',src||'https://raw.githubusercontent.com/sihoe/femundengerdal/main/sykkelkart/');
 const script=document.createElement('script');
-script.src=new URL('sykkelkart-20261127-7.js',base).href;
+script.src=new URL('sykkelkart-20261127-8.js',base).href;
 script.onerror=()=>{mount.textContent='Kartet kunne ikke lastes. Prøv å laste siden på nytt.';};
 document.head.append(script);
 })();
