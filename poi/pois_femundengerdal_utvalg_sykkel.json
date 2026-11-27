@@ -1,346 +1,644 @@
 {
-  "format": "femundengerdal-poi-selection-v2",
-  "name": "Sykkelkart sommer",
-  "items": [
-    {
-      "id": "abakus-i-baggroa-engerdal-sentrum-wp-5661",
-      "symbols": [
-        "severdighet"
+  "format": "femundengerdal-map-settings-v1",
+  "categories": {
+    "overnatting": "Overnatting",
+    "spisesteder": "Spisesteder",
+    "handel": "Handel",
+    "attraksjoner": "Attraksjoner",
+    "aktiviteter": "Aktiviteter",
+    "fiske": "Fiske",
+    "transport": "Transport",
+    "tjenester": "Tjenester",
+    "andre": "Andre",
+    "arrangementer": "Arrangementer"
+  },
+  "symbols": {
+    "anlop-femund": {
+      "label": "Anløp Fæmund II",
+      "file": "symbols-anlop-femund.svg",
+      "categories": [
+        "transport",
+        "attraksjoner"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
       ]
     },
-    {
-      "id": "besokssenter-nasjonalpark-femundsmarka-og-gutulia-wp-5777",
-      "symbols": [
-        "severdighet"
+    "bade": {
+      "label": "Bading",
+      "file": "symbols-bade.svg",
+      "categories": [
+        "aktiviteter"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
       ]
     },
-    {
-      "id": "blokkodden-villmarksmuseum-wp-5799",
-      "symbols": [
-        "severdighet"
+    "badstue": {
+      "label": "Badstue",
+      "file": "symbols-badstue.svg",
+      "categories": [
+        "aktiviteter"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
       ]
     },
-    {
-      "id": "byggbua-wp-8133",
-      "symbols": [
-        "handlekurv"
+    "bensin": {
+      "label": "Bensin",
+      "file": "symbols-bensin.svg",
+      "categories": [
+        "tjenester",
+        "transport"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
       ]
     },
-    {
-      "id": "batsto-camping-wp-10616",
-      "symbols": [
-        "telt"
+    "bobil": {
+      "label": "Bobil",
+      "file": "symbols-bobil.svg",
+      "categories": [
+        "overnatting"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
       ]
     },
-    {
-      "id": "coop-prix-engerdal-wp-11522",
-      "symbols": [
-        "handlekurv"
+    "buss": {
+      "label": "Buss",
+      "file": "symbols-buss.svg",
+      "categories": [
+        "transport"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
       ]
     },
-    {
-      "id": "dagsturhytta-rofalla-wp-15136",
-      "symbols": [
-        "grill-gapahuk"
+    "butikk": {
+      "label": "Butikk",
+      "file": "symbols-butikk.svg",
+      "categories": [
+        "handel"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
       ]
     },
-    {
-      "id": "custom-e918fc8c-7b41-42c2-91ad-ea39ab00aad1",
-      "symbols": [
-        "marker"
+    "bygg": {
+      "label": "Bygg og håndverk",
+      "file": "symbols-bygg.svg",
+      "categories": [
+        "tjenester"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
       ]
     },
-    {
-      "id": "krysset-restaurant-og-kafe-wp-9490",
-      "symbols": [
-        "bestikk"
+    "baatutleie": {
+      "label": "Båtutleie",
+      "file": "symbols-baatutleie.svg",
+      "categories": [
+        "aktiviteter",
+        "transport"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
       ]
     },
-    {
-      "id": "erling-sand-fiskefluer-wp-5644",
-      "symbols": [
-        "severdighet"
+    "baatutslipp": {
+      "label": "Båtutslipp",
+      "file": "symbols-baatutslipp.svg",
+      "categories": [
+        "tjenester",
+        "transport"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
       ]
     },
-    {
-      "id": "femund-canoe-camp-2-wp-10600",
-      "symbols": [
-        "kano",
-        "bobil",
-        "glamping",
-        "hytte",
-        "kaffe",
-        "teleskop"
+    "telt": {
+      "label": "Camping / telt",
+      "file": "symbols-telt.svg",
+      "categories": [
+        "overnatting"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
       ]
     },
-    {
-      "id": "femundsundet-storhytte-wp-10593",
-      "symbols": [
-        "hytte"
+    "ellader": {
+      "label": "Elbillading",
+      "file": "symbols-ellader.svg",
+      "categories": [
+        "tjenester",
+        "transport"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
       ]
     },
-    {
-      "id": "femundtunet-wp-10585",
-      "symbols": [
-        "seng",
-        "baatutleie",
-        "telt",
-        "glamping",
-        "hytte",
-        "kano",
-        "bestikk"
-      ]
-    },
-    {
-      "id": "fjellheimen-leirskole-wp-9517",
-      "symbols": [
-        "seng"
-      ]
-    },
-    {
-      "id": "furutun-wp-9510",
-      "symbols": [
-        "seng"
-      ]
-    },
-    {
-      "id": "galten-gard-og-smithseter-wp-10576",
-      "symbols": [
-        "seng",
+    "fiske": {
+      "label": "Fiske",
+      "file": "symbols-fiske.svg",
+      "categories": [
         "fiske",
-        "glamping",
-        "hytte",
-        "bestikk",
-        "teleskop"
+        "aktiviteter"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
       ]
     },
-    {
-      "id": "gjermund-eggen-utstillingen-wp-5721",
-      "symbols": [
-        "severdighet"
+    "glamping": {
+      "label": "Glamping",
+      "file": "symbols-glamping.svg",
+      "categories": [
+        "overnatting"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
       ]
     },
-    {
-      "id": "glotberget-gard-og-hytteutleie-wp-10569",
-      "symbols": [
-        "hytte",
-        "baatutleie",
-        "kano"
+    "grill-gapahuk": {
+      "label": "Grill / gapahuk",
+      "file": "symbols-grill-gapahuk.svg",
+      "categories": [
+        "aktiviteter"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
       ]
     },
-    {
-      "id": "haugen-gard-ved-femund-wp-13018",
-      "symbols": [
-        "hytte",
-        "butikk",
-        "lokalmat"
+    "handlekurv": {
+      "label": "Handlekurv",
+      "file": "symbols-handlekurv.svg",
+      "categories": [
+        "handel"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
       ]
     },
-    {
-      "id": "hogstad-hytte-wp-10061",
-      "symbols": [
-        "hytte"
+    "hundekjoering": {
+      "label": "Hundekjøring",
+      "file": "symbols_hundekjoering.svg",
+      "categories": [
+        "aktiviteter"
+      ],
+      "seasons": [
+        "winter"
       ]
     },
-    {
-      "id": "hylleras-sameieskog-wp-15600",
-      "symbols": [
-        "hytte"
+    "hytte": {
+      "label": "Hytte",
+      "file": "symbols-hytte.svg",
+      "categories": [
+        "overnatting"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
       ]
     },
-    {
-      "id": "isterdomen-isterfossen-campfritid-wp-14201",
-      "symbols": [
-        "bestikk",
-        "lokalmat"
+    "kaffe": {
+      "label": "Kafé",
+      "file": "symbols-kaffe.svg",
+      "categories": [
+        "spisesteder"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
       ]
     },
-    {
-      "id": "isterfossen-camp-fritid-wp-9546",
-      "symbols": [
-        "telt",
-        "bobil",
-        "hytte",
-        "bestikk"
+    "kano": {
+      "label": "Kano",
+      "file": "symbols-kano.svg",
+      "categories": [
+        "aktiviteter"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
       ]
     },
-    {
-      "id": "jonasvollen-camping-wp-10529",
-      "symbols": [
-        "telt",
-        "bobil",
-        "baatutleie",
-        "baatutslipp",
-        "fiske",
-        "parkering"
+    "kirke": {
+      "label": "Kirke",
+      "file": "symbols-kirke.svg",
+      "categories": [
+        "attraksjoner"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
       ]
     },
-    {
-      "id": "kafe-enger-wp-14734",
-      "symbols": [
-        "kaffe",
-        "lokalmat",
-        "bestikk"
+    "kultur": {
+      "label": "Kultur",
+      "file": "symbols-kultur.svg",
+      "categories": [
+        "attraksjoner"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
       ]
     },
-    {
-      "id": "kjaerran-gard-wp-9557",
-      "symbols": [
-        "hytte"
+    "lege": {
+      "label": "Lege",
+      "file": "symbols-lege.svg",
+      "categories": [
+        "tjenester"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
       ]
     },
-    {
-      "id": "ms-faemund-ll-wp-5741",
-      "symbols": [
-        "anlop-femund"
+    "lokalmat": {
+      "label": "Lokalmat",
+      "file": "symbols-lokalmat.svg",
+      "categories": [
+        "handel"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
       ]
     },
-    {
-      "id": "naerbutikken-elga-peder-rosten-eftf-wp-9500",
-      "symbols": [
-        "handlekurv",
-        "lokalmat"
+    "bestikk": {
+      "label": "Matservering",
+      "file": "symbols-bestikk.svg",
+      "categories": [
+        "spisesteder"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
       ]
     },
-    {
-      "id": "olderskogen-naturcamp-wp-10530",
-      "symbols": [
-        "telt",
-        "hytte"
+    "seng": {
+      "label": "Overnatting",
+      "file": "symbols-seng.svg",
+      "categories": [
+        "overnatting"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
       ]
     },
-    {
-      "id": "optimisten-wp-11470",
-      "symbols": [
-        "butikk"
+    "parkering": {
+      "label": "Parkering",
+      "file": "symbols-parkering.svg",
+      "categories": [
+        "tjenester",
+        "transport"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
       ]
     },
-    {
-      "id": "raevholet-wp-5770",
-      "symbols": [
-        "severdighet"
+    "rein": {
+      "label": "Rein",
+      "file": "symbols-rein.svg",
+      "categories": [
+        "attraksjoner"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
       ]
     },
-    {
-      "id": "ronningen-camp-og-hytter-wp-10389",
-      "symbols": [
-        "telt",
-        "glamping",
-        "hytte"
+    "ri": {
+      "label": "Ridning",
+      "file": "symbols-ri.svg",
+      "categories": [
+        "aktiviteter"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
       ]
     },
-    {
-      "id": "smasjokongen-wp-5673",
-      "symbols": [
-        "severdighet"
+    "seter": {
+      "label": "Seter",
+      "file": "symbols-seter.svg",
+      "categories": [
+        "attraksjoner"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
       ]
     },
-    {
-      "id": "stall-rydland-wp-11825",
-      "symbols": [
-        "ri"
+    "severdighet": {
+      "label": "Severdighet",
+      "file": "symbols-severdighet.svg",
+      "categories": [
+        "attraksjoner"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
       ]
     },
-    {
-      "id": "stenlekehusene-ved-skjaerasen-wp-5631",
-      "symbols": [
-        "severdighet"
+    "ski": {
+      "label": "Ski",
+      "file": "symbols-ski.svg",
+      "categories": [
+        "aktiviteter"
+      ],
+      "seasons": [
+        "winter"
       ]
     },
-    {
-      "id": "svukuriset-turisthytte-wp-13832",
-      "symbols": [
-        "seng",
-        "bestikk"
+    "snoscooter": {
+      "label": "Snøscooter",
+      "file": "symbols-snoscooter.svg",
+      "categories": [
+        "aktiviteter"
+      ],
+      "seasons": [
+        "winter"
       ]
     },
-    {
-      "id": "solenstua-camp-og-hytter-wp-9363",
-      "symbols": [
-        "hytte",
-        "bade",
-        "bobil",
-        "telt",
-        "fiske",
-        "bestikk"
+    "stamp": {
+      "label": "Stamp",
+      "file": "symbols-stamp.svg",
+      "categories": [
+        "aktiviteter"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
       ]
     },
-    {
-      "id": "trangsrud-utleie-wp-10087",
-      "symbols": [
-        "hytte"
+    "sykkel": {
+      "label": "Sykkel",
+      "file": "symbols-sykkel.svg",
+      "categories": [
+        "aktiviteter"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
       ]
     },
-    {
-      "id": "treskjaereren-hans-sorken-wp-5688",
-      "symbols": [
-        "severdighet"
+    "taxi": {
+      "label": "Taxi",
+      "file": "symbols-taxi.svg",
+      "categories": [
+        "transport"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
       ]
     },
-    {
-      "id": "tretopphytta-kraggbua-wp-10223",
-      "symbols": [
-        "hytte"
+    "teleskop": {
+      "label": "Teleskop",
+      "file": "symbols-teleskop.svg",
+      "categories": [
+        "aktiviteter",
+        "attraksjoner"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
       ]
     },
-    {
-      "id": "engerdal-taxi-wp-15619",
-      "symbols": [
-        "taxi"
+    "toalett": {
+      "label": "Toalett",
+      "file": "symbols-toalett.svg",
+      "categories": [
+        "tjenester"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
       ]
     },
-    {
-      "id": "trysilguidene-wp-11740",
-      "symbols": [
-        "marker"
+    "utsiktspunkt": {
+      "label": "Utsiktspunkt",
+      "file": "symbols-utsiktspunkt.svg",
+      "categories": [
+        "attraksjoner",
+        "aktiviteter"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
       ]
     },
-    {
-      "id": "valdalen-gard-servering-wp-9450",
-      "symbols": [
-        "hytte",
-        "butikk",
-        "lokalmat",
-        "bestikk",
-        "seng",
-        "teleskop"
+    "vandre": {
+      "label": "Vandring",
+      "file": "symbols-vandre.svg",
+      "categories": [
+        "aktiviteter"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
       ]
     },
-    {
-      "id": "vestre-sorken-feriegard-wp-10109",
-      "symbols": [
-        "seng",
-        "hytte"
+    "varsel": {
+      "label": "Varsel",
+      "file": "symbols-varsel.svg",
+      "categories": [
+        "andre"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
       ]
     },
-    {
-      "id": "asgard-wilderness-farm-eywas-trails-wp-15393",
-      "symbols": [
-        "hundekjoering",
-        "hytte"
+    "marker": {
+      "label": "Vanlig kartmarkør",
+      "categories": [
+        "andre"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
       ]
     }
-  ],
-  "mode": "all-except-excluded",
-  "excludedIds": [
-    "galten-gard-wp-9442",
-    "femund-glamping-wp-9539",
-    "femundlopet-wp-11573",
-    "femundtunet-servering-wp-9427",
-    "heme-dine-wp-11773",
-    "johnsgard-turistsenter-wp-10623",
-    "sparebank1-ostlandet-wp-11315",
-    "valdalen-gard-wp-10115",
-    "dnt-engerdal-og-trysil-wp-11312",
-    "engerdalsdagene-wp-11801",
-    "fjell-bia-wp-11440",
-    "spire-kommunikasjon-wp-11385",
-    "kopparleden-teaterlag-wp-11757",
-    "opsis-print-og-profil-wp-11364",
-    "solheim-hyttegrend-wp-8273",
-    "okorad-engerdal-wp-11406",
-    "fagmobler-trysil-wp-8147",
-    "trysil-bilberging-wp-15544",
-    "trysil-vask-og-rens-wp-8071"
-  ]
+  },
+  "presets": {
+    "sykkel": {
+      "label": "Sykkelkart",
+      "categories": [
+        "overnatting",
+        "spisesteder",
+        "handel",
+        "attraksjoner",
+        "aktiviteter",
+        "fiske",
+        "transport",
+        "tjenester",
+        "arrangementer"
+      ],
+      "layers": {
+        "sykkelturer": true,
+        "fotturer": false,
+        "fiskevann": false
+      },
+      "season": "summer",
+      "excludedActorIds": [
+        "norse-quest-husky-tours-wp-15668",
+        "solheim-hyttegrend-wp-8273",
+        "sparebank1-ostlandet-wp-11315",
+        "sm-scooterutleie-wp-11626",
+        "opsis-print-og-profil-wp-11364",
+        "femund-glamping-wp-9539",
+        "femundlopet-wp-11573",
+        "spire-kommunikasjon-wp-11385",
+        "solen-alpinsenter-wp-13390",
+        "trysil-vask-og-rens-wp-8071",
+        "valdalen-gard-wp-10115",
+        "okorad-engerdal-wp-11406"
+      ]
+    },
+    "fottur": {
+      "label": "Fotturkart",
+      "categories": [
+        "overnatting",
+        "spisesteder",
+        "handel",
+        "attraksjoner",
+        "aktiviteter",
+        "fiske",
+        "transport",
+        "tjenester",
+        "arrangementer"
+      ],
+      "layers": {
+        "sykkelturer": false,
+        "fotturer": true,
+        "fiskevann": false
+      },
+      "season": "summer"
+    },
+    "fiske": {
+      "label": "Fiskekart",
+      "categories": [
+        "overnatting",
+        "spisesteder",
+        "handel",
+        "attraksjoner",
+        "aktiviteter",
+        "fiske",
+        "transport",
+        "tjenester",
+        "arrangementer"
+      ],
+      "layers": {
+        "sykkelturer": false,
+        "fotturer": false,
+        "fiskevann": true
+      },
+      "season": "summer"
+    },
+    "alt-kartinnhold-sommer": {
+      "label": "Alt kartinnhold sommer",
+      "categories": [
+        "overnatting",
+        "spisesteder",
+        "handel",
+        "attraksjoner",
+        "aktiviteter",
+        "fiske",
+        "transport",
+        "tjenester",
+        "arrangementer"
+      ],
+      "layers": {
+        "sykkelturer": true,
+        "fotturer": false,
+        "fiskevann": false
+      },
+      "season": "summer",
+      "excludedActorIds": [
+        "kopparleden-teaterlag-wp-11757",
+        "statskog-wp-8187",
+        "okorad-engerdal-wp-11406",
+        "ostlandet-motorservice-wp-12626",
+        "solheim-hyttegrend-wp-8273",
+        "dnt-engerdal-og-trysil-wp-11312",
+        "engerdal-snoscooterforening-wp-11672",
+        "fagmobler-trysil-wp-8147",
+        "trysil-bilberging-wp-15544",
+        "trysil-vask-og-rens-wp-8071",
+        "spire-kommunikasjon-wp-11385",
+        "opsis-print-og-profil-wp-11364",
+        "femundlopet-wp-11573",
+        "fjell-huskies-wp-11691",
+        "norse-quest-husky-tours-wp-15668",
+        "sm-scooterutleie-wp-11626",
+        "sparebank1-ostlandet-wp-11315",
+        "solen-alpinsenter-wp-13390",
+        "anna-i-odemarka-wp-5703"
+      ]
+    },
+    "kartinnhold-vinter": {
+      "label": "Kartinnhold vinter",
+      "categories": [
+        "overnatting",
+        "spisesteder",
+        "handel",
+        "attraksjoner",
+        "aktiviteter",
+        "fiske",
+        "transport",
+        "tjenester",
+        "arrangementer"
+      ],
+      "layers": {
+        "sykkelturer": true,
+        "fotturer": false,
+        "fiskevann": false
+      },
+      "season": "summer",
+      "excludedActorIds": [
+        "kopparleden-teaterlag-wp-11757",
+        "statskog-wp-8187",
+        "okorad-engerdal-wp-11406",
+        "solheim-hyttegrend-wp-8273",
+        "dnt-engerdal-og-trysil-wp-11312",
+        "engerdal-snoscooterforening-wp-11672",
+        "fagmobler-trysil-wp-8147",
+        "trysil-bilberging-wp-15544",
+        "trysil-vask-og-rens-wp-8071",
+        "spire-kommunikasjon-wp-11385",
+        "opsis-print-og-profil-wp-11364",
+        "sparebank1-ostlandet-wp-11315",
+        "anna-i-odemarka-wp-5703",
+        "blokkodden-villmarksmuseum-wp-5799",
+        "heme-dine-wp-11773",
+        "ms-faemund-ll-wp-5741",
+        "dagsturhytta-rofalla-wp-15136",
+        "engerdalsdagene-wp-11801",
+        "femundtunet-servering-wp-9427",
+        "stenlekehusene-ved-skjaerasen-wp-5631",
+        "svukuriset-turisthytte-wp-13832"
+      ]
+    }
+  }
 }

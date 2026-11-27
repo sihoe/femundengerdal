@@ -1,0 +1,643 @@
+{
+  "format": "femundengerdal-map-settings-v1",
+  "categories": {
+    "overnatting": "Overnatting",
+    "spisesteder": "Spisesteder",
+    "handel": "Handel",
+    "attraksjoner": "Attraksjoner",
+    "aktiviteter": "Aktiviteter",
+    "fiske": "Fiske",
+    "transport": "Transport",
+    "tjenester": "Tjenester",
+    "andre": "Andre",
+    "arrangementer": "Arrangementer"
+  },
+  "symbols": {
+    "anlop-femund": {
+      "label": "Anløp Fæmund II",
+      "file": "symbols-anlop-femund.svg",
+      "categories": [
+        "transport",
+        "attraksjoner"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
+      ]
+    },
+    "bade": {
+      "label": "Bading",
+      "file": "symbols-bade.svg",
+      "categories": [
+        "aktiviteter"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
+      ]
+    },
+    "badstue": {
+      "label": "Badstue",
+      "file": "symbols-badstue.svg",
+      "categories": [
+        "aktiviteter"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
+      ]
+    },
+    "bensin": {
+      "label": "Bensin",
+      "file": "symbols-bensin.svg",
+      "categories": [
+        "tjenester",
+        "transport"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
+      ]
+    },
+    "bobil": {
+      "label": "Bobil",
+      "file": "symbols-bobil.svg",
+      "categories": [
+        "overnatting"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
+      ]
+    },
+    "buss": {
+      "label": "Buss",
+      "file": "symbols-buss.svg",
+      "categories": [
+        "transport"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
+      ]
+    },
+    "butikk": {
+      "label": "Butikk",
+      "file": "symbols-butikk.svg",
+      "categories": [
+        "handel"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
+      ]
+    },
+    "bygg": {
+      "label": "Bygg og håndverk",
+      "file": "symbols-bygg.svg",
+      "categories": [
+        "tjenester"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
+      ]
+    },
+    "baatutleie": {
+      "label": "Båtutleie",
+      "file": "symbols-baatutleie.svg",
+      "categories": [
+        "aktiviteter",
+        "transport"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
+      ]
+    },
+    "baatutslipp": {
+      "label": "Båtutslipp",
+      "file": "symbols-baatutslipp.svg",
+      "categories": [
+        "tjenester",
+        "transport"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
+      ]
+    },
+    "telt": {
+      "label": "Camping / telt",
+      "file": "symbols-telt.svg",
+      "categories": [
+        "overnatting"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
+      ]
+    },
+    "ellader": {
+      "label": "Elbillading",
+      "file": "symbols-ellader.svg",
+      "categories": [
+        "tjenester",
+        "transport"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
+      ]
+    },
+    "fiske": {
+      "label": "Fiske",
+      "file": "symbols-fiske.svg",
+      "categories": [
+        "fiske",
+        "aktiviteter"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
+      ]
+    },
+    "glamping": {
+      "label": "Glamping",
+      "file": "symbols-glamping.svg",
+      "categories": [
+        "overnatting"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
+      ]
+    },
+    "grill-gapahuk": {
+      "label": "Grill / gapahuk",
+      "file": "symbols-grill-gapahuk.svg",
+      "categories": [
+        "aktiviteter"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
+      ]
+    },
+    "handlekurv": {
+      "label": "Handlekurv",
+      "file": "symbols-handlekurv.svg",
+      "categories": [
+        "handel"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
+      ]
+    },
+    "hundekjoering": {
+      "label": "Hundekjøring",
+      "file": "symbols_hundekjoering.svg",
+      "categories": [
+        "aktiviteter"
+      ],
+      "seasons": [
+        "winter"
+      ]
+    },
+    "hytte": {
+      "label": "Hytte",
+      "file": "symbols-hytte.svg",
+      "categories": [
+        "overnatting"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
+      ]
+    },
+    "kaffe": {
+      "label": "Kafé",
+      "file": "symbols-kaffe.svg",
+      "categories": [
+        "spisesteder"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
+      ]
+    },
+    "kano": {
+      "label": "Kano",
+      "file": "symbols-kano.svg",
+      "categories": [
+        "aktiviteter"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
+      ]
+    },
+    "kirke": {
+      "label": "Kirke",
+      "file": "symbols-kirke.svg",
+      "categories": [
+        "attraksjoner"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
+      ]
+    },
+    "kultur": {
+      "label": "Kultur",
+      "file": "symbols-kultur.svg",
+      "categories": [
+        "attraksjoner"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
+      ]
+    },
+    "lege": {
+      "label": "Lege",
+      "file": "symbols-lege.svg",
+      "categories": [
+        "tjenester"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
+      ]
+    },
+    "lokalmat": {
+      "label": "Lokalmat",
+      "file": "symbols-lokalmat.svg",
+      "categories": [
+        "handel"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
+      ]
+    },
+    "bestikk": {
+      "label": "Matservering",
+      "file": "symbols-bestikk.svg",
+      "categories": [
+        "spisesteder"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
+      ]
+    },
+    "seng": {
+      "label": "Overnatting",
+      "file": "symbols-seng.svg",
+      "categories": [
+        "overnatting"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
+      ]
+    },
+    "parkering": {
+      "label": "Parkering",
+      "file": "symbols-parkering.svg",
+      "categories": [
+        "tjenester",
+        "transport"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
+      ]
+    },
+    "rein": {
+      "label": "Rein",
+      "file": "symbols-rein.svg",
+      "categories": [
+        "attraksjoner"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
+      ]
+    },
+    "ri": {
+      "label": "Ridning",
+      "file": "symbols-ri.svg",
+      "categories": [
+        "aktiviteter"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
+      ]
+    },
+    "seter": {
+      "label": "Seter",
+      "file": "symbols-seter.svg",
+      "categories": [
+        "attraksjoner"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
+      ]
+    },
+    "severdighet": {
+      "label": "Severdighet",
+      "file": "symbols-severdighet.svg",
+      "categories": [
+        "attraksjoner"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
+      ]
+    },
+    "ski": {
+      "label": "Ski",
+      "file": "symbols-ski.svg",
+      "categories": [
+        "aktiviteter"
+      ],
+      "seasons": [
+        "winter"
+      ]
+    },
+    "snoscooter": {
+      "label": "Snøscooter",
+      "file": "symbols-snoscooter.svg",
+      "categories": [
+        "aktiviteter"
+      ],
+      "seasons": [
+        "winter"
+      ]
+    },
+    "stamp": {
+      "label": "Stamp",
+      "file": "symbols-stamp.svg",
+      "categories": [
+        "aktiviteter"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
+      ]
+    },
+    "sykkel": {
+      "label": "Sykkel",
+      "file": "symbols-sykkel.svg",
+      "categories": [
+        "aktiviteter"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
+      ]
+    },
+    "taxi": {
+      "label": "Taxi",
+      "file": "symbols-taxi.svg",
+      "categories": [
+        "transport"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
+      ]
+    },
+    "teleskop": {
+      "label": "Teleskop",
+      "file": "symbols-teleskop.svg",
+      "categories": [
+        "aktiviteter",
+        "attraksjoner"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
+      ]
+    },
+    "toalett": {
+      "label": "Toalett",
+      "file": "symbols-toalett.svg",
+      "categories": [
+        "tjenester"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
+      ]
+    },
+    "utsiktspunkt": {
+      "label": "Utsiktspunkt",
+      "file": "symbols-utsiktspunkt.svg",
+      "categories": [
+        "attraksjoner",
+        "aktiviteter"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
+      ]
+    },
+    "vandre": {
+      "label": "Vandring",
+      "file": "symbols-vandre.svg",
+      "categories": [
+        "aktiviteter"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
+      ]
+    },
+    "varsel": {
+      "label": "Varsel",
+      "file": "symbols-varsel.svg",
+      "categories": [
+        "andre"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
+      ]
+    },
+    "marker": {
+      "label": "Vanlig kartmarkør",
+      "categories": [
+        "andre"
+      ],
+      "seasons": [
+        "summer",
+        "winter"
+      ]
+    }
+  },
+  "presets": {
+    "sykkel": {
+      "label": "Sykkelkart",
+      "categories": [
+        "overnatting",
+        "spisesteder",
+        "handel",
+        "attraksjoner",
+        "aktiviteter",
+        "fiske",
+        "transport",
+        "tjenester",
+        "arrangementer"
+      ],
+      "layers": {
+        "sykkelturer": true,
+        "fotturer": false,
+        "fiskevann": false
+      },
+      "season": "summer",
+      "excludedActorIds": [
+        "norse-quest-husky-tours-wp-15668",
+        "solheim-hyttegrend-wp-8273",
+        "sparebank1-ostlandet-wp-11315",
+        "sm-scooterutleie-wp-11626",
+        "opsis-print-og-profil-wp-11364",
+        "femund-glamping-wp-9539",
+        "femundlopet-wp-11573",
+        "spire-kommunikasjon-wp-11385",
+        "solen-alpinsenter-wp-13390",
+        "trysil-vask-og-rens-wp-8071",
+        "valdalen-gard-wp-10115",
+        "okorad-engerdal-wp-11406"
+      ]
+    },
+    "fottur": {
+      "label": "Fotturkart",
+      "categories": [
+        "overnatting",
+        "spisesteder",
+        "handel",
+        "attraksjoner",
+        "aktiviteter",
+        "fiske",
+        "transport",
+        "tjenester",
+        "arrangementer"
+      ],
+      "layers": {
+        "sykkelturer": false,
+        "fotturer": true,
+        "fiskevann": false
+      },
+      "season": "summer"
+    },
+    "fiske": {
+      "label": "Fiskekart",
+      "categories": [
+        "overnatting",
+        "spisesteder",
+        "handel",
+        "attraksjoner",
+        "aktiviteter",
+        "fiske",
+        "transport",
+        "tjenester",
+        "arrangementer"
+      ],
+      "layers": {
+        "sykkelturer": false,
+        "fotturer": false,
+        "fiskevann": true
+      },
+      "season": "summer"
+    },
+    "alt-kartinnhold-sommer": {
+      "label": "Alt kartinnhold sommer",
+      "categories": [
+        "overnatting",
+        "spisesteder",
+        "handel",
+        "attraksjoner",
+        "aktiviteter",
+        "fiske",
+        "transport",
+        "tjenester",
+        "arrangementer"
+      ],
+      "layers": {
+        "sykkelturer": true,
+        "fotturer": false,
+        "fiskevann": false
+      },
+      "season": "summer",
+      "excludedActorIds": [
+        "kopparleden-teaterlag-wp-11757",
+        "statskog-wp-8187",
+        "okorad-engerdal-wp-11406",
+        "solheim-hyttegrend-wp-8273",
+        "dnt-engerdal-og-trysil-wp-11312",
+        "engerdal-snoscooterforening-wp-11672",
+        "fagmobler-trysil-wp-8147",
+        "trysil-vask-og-rens-wp-8071",
+        "spire-kommunikasjon-wp-11385",
+        "opsis-print-og-profil-wp-11364",
+        "femundlopet-wp-11573",
+        "fjell-huskies-wp-11691",
+        "norse-quest-husky-tours-wp-15668",
+        "sm-scooterutleie-wp-11626",
+        "sparebank1-ostlandet-wp-11315",
+        "solen-alpinsenter-wp-13390",
+        "femund-glamping-wp-9539",
+        "valdalen-gard-wp-10115"
+      ]
+    },
+    "kartinnhold-vinter": {
+      "label": "Kartinnhold vinter",
+      "categories": [
+        "overnatting",
+        "spisesteder",
+        "handel",
+        "attraksjoner",
+        "aktiviteter",
+        "fiske",
+        "transport",
+        "tjenester",
+        "arrangementer"
+      ],
+      "layers": {
+        "sykkelturer": true,
+        "fotturer": false,
+        "fiskevann": false
+      },
+      "season": "summer",
+      "excludedActorIds": [
+        "kopparleden-teaterlag-wp-11757",
+        "statskog-wp-8187",
+        "okorad-engerdal-wp-11406",
+        "solheim-hyttegrend-wp-8273",
+        "dnt-engerdal-og-trysil-wp-11312",
+        "engerdal-snoscooterforening-wp-11672",
+        "fagmobler-trysil-wp-8147",
+        "trysil-bilberging-wp-15544",
+        "trysil-vask-og-rens-wp-8071",
+        "spire-kommunikasjon-wp-11385",
+        "opsis-print-og-profil-wp-11364",
+        "sparebank1-ostlandet-wp-11315",
+        "anna-i-odemarka-wp-5703",
+        "blokkodden-villmarksmuseum-wp-5799",
+        "heme-dine-wp-11773",
+        "ms-faemund-ll-wp-5741",
+        "dagsturhytta-rofalla-wp-15136",
+        "engerdalsdagene-wp-11801",
+        "femundtunet-servering-wp-9427",
+        "stenlekehusene-ved-skjaerasen-wp-5631",
+        "svukuriset-turisthytte-wp-13832"
+      ]
+    }
+  }
+}
