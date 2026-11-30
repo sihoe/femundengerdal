@@ -1,903 +1,2767 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<gpx creator="fabulator:gpx-builder" version="1.1" xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 https://www.topografix.com/GPX/1/1/gpx.xsd">
-  <metadata>
-    <name>Østerfjellet. Nesten en rundtur</name>
-    <copyright author="UT.no">
-      <year>2026</year>
-      <license>http://creativecommons.org/licenses/by-nc/4.0/deed.no</license>
-    </copyright>
-    <link href="https://ut.no"></link>
-  </metadata>
-  <trk>
-    <trkseg>
-      <trkpt lat="61.65194" lon="12.166867">
-        <ele>882</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.651986" lon="12.166793">
-        <ele>882</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.652099" lon="12.166409">
-        <ele>880</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.652112" lon="12.166366">
-        <ele>880</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.65213" lon="12.166339">
-        <ele>880</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.652251" lon="12.166164">
-        <ele>880</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.652365" lon="12.166872">
-        <ele>882</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.652542" lon="12.167513">
-        <ele>885</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.6528" lon="12.167575">
-        <ele>886</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.652871" lon="12.167593">
-        <ele>886</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.653006" lon="12.16775">
-        <ele>887</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.653227" lon="12.168098">
-        <ele>889</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.653342" lon="12.168312">
-        <ele>890</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.653441" lon="12.168472">
-        <ele>890</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.653599" lon="12.168692">
-        <ele>890</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.653706" lon="12.168825">
-        <ele>890</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.653902" lon="12.16901">
-        <ele>891</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.654133" lon="12.169334">
-        <ele>891</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.654244" lon="12.16945">
-        <ele>892</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.654444" lon="12.169782">
-        <ele>893</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.654593" lon="12.169986">
-        <ele>894</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.654734" lon="12.170125">
-        <ele>894</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.654785" lon="12.170191">
-        <ele>894</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.654865" lon="12.170294">
-        <ele>895</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.65491" lon="12.170397">
-        <ele>895</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.654978" lon="12.170625">
-        <ele>895</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.655016" lon="12.170831">
-        <ele>895</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.655054" lon="12.171097">
-        <ele>895</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.655064" lon="12.171165">
-        <ele>895</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.655065" lon="12.171494">
-        <ele>895</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.655048" lon="12.171771">
-        <ele>895</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.655002" lon="12.172115">
-        <ele>896</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.654998" lon="12.172562">
-        <ele>896</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.655017" lon="12.172749">
-        <ele>896</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.655019" lon="12.173435">
-        <ele>897</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.655017" lon="12.173987">
-        <ele>899</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.655045" lon="12.174183">
-        <ele>899</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.655047" lon="12.174633">
-        <ele>900</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.655039" lon="12.17477">
-        <ele>900</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.655015" lon="12.174905">
-        <ele>900</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.655013" lon="12.175176">
-        <ele>900</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.655022" lon="12.175297">
-        <ele>900</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.655025" lon="12.17564">
-        <ele>900</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.654991" lon="12.175948">
-        <ele>899</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.654989" lon="12.176216">
-        <ele>899</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.655008" lon="12.176535">
-        <ele>898</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.655034" lon="12.176805">
-        <ele>898</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.655055" lon="12.177144">
-        <ele>898</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.655055" lon="12.177196">
-        <ele>898</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.655056" lon="12.177285">
-        <ele>898</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.655067" lon="12.177404">
-        <ele>898</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.655059" lon="12.178098">
-        <ele>899</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.655045" lon="12.178232">
-        <ele>899</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.655017" lon="12.178503">
-        <ele>899</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.654951" lon="12.178933">
-        <ele>900</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.65494" lon="12.179199">
-        <ele>900</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.654937" lon="12.179243">
-        <ele>900</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.654923" lon="12.179399">
-        <ele>900</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.654849" lon="12.179784">
-        <ele>900</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.654817" lon="12.179996">
-        <ele>900</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.654749" lon="12.180555">
-        <ele>900</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.654699" lon="12.180815">
-        <ele>900</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.654698" lon="12.180875">
-        <ele>900</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.654679" lon="12.181502">
-        <ele>900</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.654672" lon="12.181547">
-        <ele>900</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.654639" lon="12.181755">
-        <ele>900</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.6546" lon="12.181934">
-        <ele>900</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.654541" lon="12.182204">
-        <ele>900</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.654474" lon="12.182439">
-        <ele>900</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.654447" lon="12.182688">
-        <ele>900</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.654443" lon="12.183394">
-        <ele>900</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.654434" lon="12.183529">
-        <ele>901</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.654396" lon="12.183768">
-        <ele>901</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.654281" lon="12.184177">
-        <ele>901</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.654238" lon="12.184362">
-        <ele>902</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.654181" lon="12.184701">
-        <ele>902</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.654178" lon="12.184722">
-        <ele>902</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.654096" lon="12.185075">
-        <ele>903</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.653928" lon="12.185677">
-        <ele>905</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.653843" lon="12.185944">
-        <ele>905</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.653593" lon="12.18648">
-        <ele>905</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.653492" lon="12.186655">
-        <ele>905</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.653293" lon="12.186964">
-        <ele>905</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.65321" lon="12.187073">
-        <ele>905</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.653096" lon="12.187166">
-        <ele>905</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.652959" lon="12.187355">
-        <ele>905</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.652836" lon="12.187572">
-        <ele>906</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.652821" lon="12.187586">
-        <ele>906</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.65281" lon="12.188033">
-        <ele>906</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.653013" lon="12.189355">
-        <ele>906</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.65306" lon="12.189733">
-        <ele>906</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.653063" lon="12.189762">
-        <ele>906</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.653119" lon="12.190212">
-        <ele>907</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.653292" lon="12.191602">
-        <ele>907</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.65355" lon="12.192324">
-        <ele>908</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.653607" lon="12.192485">
-        <ele>908</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.653647" lon="12.192556">
-        <ele>908</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.653845" lon="12.192914">
-        <ele>909</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.65399" lon="12.193596">
-        <ele>910</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.654184" lon="12.194342">
-        <ele>910</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.654244" lon="12.194577">
-        <ele>910</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.654368" lon="12.19508">
-        <ele>910</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.654414" lon="12.195267">
-        <ele>910</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.654807" lon="12.196133">
-        <ele>912</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.654964" lon="12.196682">
-        <ele>914</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.655215" lon="12.197754">
-        <ele>917</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.655275" lon="12.197971">
-        <ele>918</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.655297" lon="12.198049">
-        <ele>918</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.655367" lon="12.198303">
-        <ele>919</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.655718" lon="12.198784">
-        <ele>920</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.656182" lon="12.199356">
-        <ele>920</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.656231" lon="12.199473">
-        <ele>921</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.656351" lon="12.19976">
-        <ele>921</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.656435" lon="12.200305">
-        <ele>923</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.65686" lon="12.201303">
-        <ele>927</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.657064" lon="12.201784">
-        <ele>928</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.657067" lon="12.201797">
-        <ele>929</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.657314" lon="12.202826">
-        <ele>930</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.65748" lon="12.203538">
-        <ele>933</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.6576" lon="12.203711">
-        <ele>933</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.657835" lon="12.204038">
-        <ele>935</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.657902" lon="12.204304">
-        <ele>935</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.657902" lon="12.204304">
-        <ele>935</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.657902" lon="12.204304">
-        <ele>935</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.657915" lon="12.204358">
-        <ele>936</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.658205" lon="12.205468">
-        <ele>941</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.658427" lon="12.206407">
-        <ele>945</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.65852" lon="12.206802">
-        <ele>947</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.658682" lon="12.207105">
-        <ele>948</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.658806" lon="12.207226">
-        <ele>949</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.658842" lon="12.207551">
-        <ele>952</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.658922" lon="12.207892">
-        <ele>956</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.659106" lon="12.208069">
-        <ele>958</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.659125" lon="12.208088">
-        <ele>958</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.659299" lon="12.208482">
-        <ele>961</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.659349" lon="12.208775">
-        <ele>962</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.659568" lon="12.20907">
-        <ele>964</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.659584" lon="12.209091">
-        <ele>964</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.659665" lon="12.209263">
-        <ele>965</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.659782" lon="12.209514">
-        <ele>967</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.660094" lon="12.210018">
-        <ele>970</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.660287" lon="12.210655">
-        <ele>977</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.660397" lon="12.21073">
-        <ele>977</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.6605" lon="12.2108">
-        <ele>979</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.660767" lon="12.211001">
-        <ele>980</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.661092" lon="12.211443">
-        <ele>983</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.661119" lon="12.211548">
-        <ele>983</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.661208" lon="12.211893">
-        <ele>986</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.661289" lon="12.212521">
-        <ele>989</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.661405" lon="12.213882">
-        <ele>999</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.661495" lon="12.214263">
-        <ele>1001</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.66162" lon="12.214496">
-        <ele>1002</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.661814" lon="12.214859">
-        <ele>1004</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.662321" lon="12.216083">
-        <ele>1010</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.662777" lon="12.21722">
-        <ele>1014</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.663343" lon="12.218264">
-        <ele>1019</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.663855" lon="12.219007">
-        <ele>1026</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.663926" lon="12.219108">
-        <ele>1027</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.664126" lon="12.219392">
-        <ele>1032</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.664461" lon="12.220089">
-        <ele>1040</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.664576" lon="12.22038">
-        <ele>1042</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.664692" lon="12.220672">
-        <ele>1046</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.664826" lon="12.220783">
-        <ele>1048</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.665288" lon="12.221253">
-        <ele>1054</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.665552" lon="12.221332">
-        <ele>1057</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.666116" lon="12.221281">
-        <ele>1060</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.666192" lon="12.221248">
-        <ele>1060</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.666589" lon="12.221075">
-        <ele>1062</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.667329" lon="12.220599">
-        <ele>1071</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.668135" lon="12.22027">
-        <ele>1079</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.668672" lon="12.219894">
-        <ele>1084</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.668831" lon="12.219806">
-        <ele>1086</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.669154" lon="12.219626">
-        <ele>1089</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.670201" lon="12.218968">
-        <ele>1097</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.670475" lon="12.21878">
-        <ele>1098</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.670674" lon="12.218741">
-        <ele>1098</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.670922" lon="12.218955">
-        <ele>1097</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.671506" lon="12.21968">
-        <ele>1095</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.672197" lon="12.220397">
-        <ele>1093</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.67285" lon="12.220912">
-        <ele>1091</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.672946" lon="12.221054">
-        <ele>1088</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.672946" lon="12.221054">
-        <ele>1088</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.672934" lon="12.221088">
-        <ele>1088</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.671794" lon="12.223835">
-        <ele>1072</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.671794" lon="12.223835">
-        <ele>1072</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.671763" lon="12.223345">
-        <ele>1076</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.671494" lon="12.22342">
-        <ele>1076</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.671126" lon="12.223504">
-        <ele>1075</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.670967" lon="12.22358">
-        <ele>1075</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.670674" lon="12.224016">
-        <ele>1070</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.670343" lon="12.224486">
-        <ele>1068</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.670061" lon="12.224777">
-        <ele>1067</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.670061" lon="12.224777">
-        <ele>1067</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.670061" lon="12.224777">
-        <ele>1067</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.669832" lon="12.225013">
-        <ele>1065</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.669367" lon="12.225321">
-        <ele>1062</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.668911" lon="12.225434">
-        <ele>1061</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.668523" lon="12.225489">
-        <ele>1060</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.668117" lon="12.225382">
-        <ele>1059</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.667493" lon="12.22513">
-        <ele>1059</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.667121" lon="12.22498">
-        <ele>1059</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.666864" lon="12.224829">
-        <ele>1059</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.666664" lon="12.224806">
-        <ele>1058</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.666462" lon="12.224896">
-        <ele>1058</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.665729" lon="12.225248">
-        <ele>1057</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.664668" lon="12.225487">
-        <ele>1054</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.66314" lon="12.225982">
-        <ele>1051</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.662351" lon="12.226463">
-        <ele>1047</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.662015" lon="12.226687">
-        <ele>1046</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.661832" lon="12.226966">
-        <ele>1045</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.661832" lon="12.226966">
-        <ele>1045</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.661936" lon="12.227268">
-        <ele>1044</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.659818" lon="12.232418">
-        <ele>1032</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.659818" lon="12.232418">
-        <ele>1032</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.659818" lon="12.232418">
-        <ele>1032</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.658432" lon="12.230015">
-        <ele>1036</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.658432" lon="12.230015">
-        <ele>1036</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.658432" lon="12.230015">
-        <ele>1036</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.657617" lon="12.224522">
-        <ele>1040</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.657617" lon="12.224522">
-        <ele>1040</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.657617" lon="12.224522">
-        <ele>1040</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-      <trkpt lat="61.660388" lon="12.210789">
-        <ele>979</ele>
-        <time>2026-10-16T06:46:42.470Z</time>
-      </trkpt>
-    </trkseg>
-  </trk>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" creator="FootpathAndroid/3.1/1851" version="1.1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+	<metadata>
+		<name>Østerfjellet. Nesten en rundtur</name>
+		<link href="https://footpathapp.com">
+			<text>Footpath</text>
+		</link>
+		<time>2026-11-30T17:13:03Z</time>
+	</metadata>
+	<trk>
+		<name>Østerfjellet. Nesten en rundtur</name>
+		<trkseg>
+			<trkpt lat="61.65194" lon="12.16687">
+				<ele>881.9</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65199" lon="12.16679">
+				<ele>881.9</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6521" lon="12.16641">
+				<ele>882</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65211" lon="12.16637">
+				<ele>882</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65213" lon="12.16634">
+				<ele>882</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65225" lon="12.16616">
+				<ele>882.1</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6523641" lon="12.1668351">
+				<ele>883.4</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65237" lon="12.16687">
+				<ele>883.5</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65254" lon="12.16751">
+				<ele>885.1</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6528" lon="12.16758">
+				<ele>886.4</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65287" lon="12.16759">
+				<ele>886.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65301" lon="12.16775">
+				<ele>887.7</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65323" lon="12.1681">
+				<ele>888.9</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65334" lon="12.16831">
+				<ele>889.5</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6533915" lon="12.1683924">
+				<ele>889.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65344" lon="12.16847">
+				<ele>890.1</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6536" lon="12.16869">
+				<ele>890.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6536148" lon="12.1687088">
+				<ele>890.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65371" lon="12.16883">
+				<ele>891.2</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6538541" lon="12.1689665">
+				<ele>891.7</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6539" lon="12.16901">
+				<ele>891.9</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6540826" lon="12.1692641">
+				<ele>892.5</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65413" lon="12.16933">
+				<ele>892.7</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65424" lon="12.16945">
+				<ele>893</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6543097" lon="12.1695651">
+				<ele>893.2</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65444" lon="12.16978">
+				<ele>893.5</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6545264" lon="12.169901">
+				<ele>893.7</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65459" lon="12.16999">
+				<ele>893.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65473" lon="12.17013">
+				<ele>894</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65479" lon="12.17019">
+				<ele>894.1</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65487" lon="12.17029">
+				<ele>894.3</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65491" lon="12.1704">
+				<ele>894.4</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65498" lon="12.17063">
+				<ele>894.7</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65502" lon="12.17083">
+				<ele>894.9</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65505" lon="12.1711">
+				<ele>895.2</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65506" lon="12.17117">
+				<ele>895.2</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65507" lon="12.17149">
+				<ele>895.6</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65505" lon="12.17177">
+				<ele>895.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.655" lon="12.17212">
+				<ele>896.2</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.655" lon="12.1721839">
+				<ele>896.3</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.655" lon="12.17256">
+				<ele>896.6</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65502" lon="12.17275">
+				<ele>896.7</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65502" lon="12.1733134">
+				<ele>897.1</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65502" lon="12.17344">
+				<ele>897.2</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65502" lon="12.1738805">
+				<ele>897.5</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65502" lon="12.17399">
+				<ele>897.5</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65505" lon="12.17418">
+				<ele>897.6</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65505" lon="12.1744374">
+				<ele>897.7</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65505" lon="12.17463">
+				<ele>897.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65504" lon="12.17477">
+				<ele>897.9</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65502" lon="12.17491">
+				<ele>897.9</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6550168" lon="12.1749964">
+				<ele>897.9</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65501" lon="12.17518">
+				<ele>898</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65502" lon="12.1753">
+				<ele>898</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6550277" lon="12.1755606">
+				<ele>898.1</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65503" lon="12.17564">
+				<ele>898.1</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65499" lon="12.17595">
+				<ele>898.2</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65499" lon="12.1761163">
+				<ele>898.2</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65499" lon="12.17622">
+				<ele>898.3</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65501" lon="12.17654">
+				<ele>898.4</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6550203" lon="12.1766789">
+				<ele>898.4</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65503" lon="12.17681">
+				<ele>898.5</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65506" lon="12.17714">
+				<ele>898.6</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65506" lon="12.1772">
+				<ele>898.6</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65506" lon="12.1772385">
+				<ele>898.6</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65506" lon="12.17729">
+				<ele>898.6</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65507" lon="12.1774">
+				<ele>898.7</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65506" lon="12.1781">
+				<ele>899</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65505" lon="12.17823">
+				<ele>899.1</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65502" lon="12.1785">
+				<ele>899.3</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.654954" lon="12.1789052">
+				<ele>899.5</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65495" lon="12.17893">
+				<ele>899.5</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65494" lon="12.1792">
+				<ele>899.7</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65494" lon="12.17924">
+				<ele>899.7</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65492" lon="12.1794">
+				<ele>899.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6549089" lon="12.1794603">
+				<ele>899.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65485" lon="12.17978">
+				<ele>900</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65482" lon="12.18">
+				<ele>900.1</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65475" lon="12.18056">
+				<ele>900.4</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6547" lon="12.18082">
+				<ele>900.5</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6547" lon="12.18088">
+				<ele>900.6</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6546932" lon="12.1810893">
+				<ele>900.7</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65468" lon="12.1815">
+				<ele>900.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65467" lon="12.18155">
+				<ele>900.9</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6546562" lon="12.1816469">
+				<ele>900.9</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65464" lon="12.18176">
+				<ele>901</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6546" lon="12.18193">
+				<ele>901</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6545478" lon="12.1821648">
+				<ele>901.2</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65454" lon="12.1822">
+				<ele>901.2</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65447" lon="12.18244">
+				<ele>901.3</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65445" lon="12.18269">
+				<ele>901.5</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65444" lon="12.18339">
+				<ele>901.9</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65443" lon="12.18353">
+				<ele>902</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6544" lon="12.18377">
+				<ele>902.2</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65428" lon="12.18418">
+				<ele>902.6</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6542553" lon="12.184291">
+				<ele>902.7</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65424" lon="12.18436">
+				<ele>902.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65418" lon="12.1847">
+				<ele>903.1</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6541553" lon="12.1848171">
+				<ele>903.2</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6541" lon="12.18508">
+				<ele>903.5</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.654032" lon="12.18532">
+				<ele>903.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65393" lon="12.18568">
+				<ele>904.1</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65384" lon="12.18594">
+				<ele>904.4</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65359" lon="12.18648">
+				<ele>904.9</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6535156" lon="12.1866139">
+				<ele>905</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65349" lon="12.18666">
+				<ele>905</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6532982" lon="12.1869478">
+				<ele>905.2</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65329" lon="12.18696">
+				<ele>905.2</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65321" lon="12.18707">
+				<ele>905.2</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6531" lon="12.18717">
+				<ele>905.2</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6530631" lon="12.18722">
+				<ele>905.2</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65296" lon="12.18736">
+				<ele>905.1</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65284" lon="12.18757">
+				<ele>905.1</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65282" lon="12.18759">
+				<ele>905.1</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65281" lon="12.18803">
+				<ele>905</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6528999" lon="12.1886278">
+				<ele>904.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6529812" lon="12.1891684">
+				<ele>904.6</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65301" lon="12.18936">
+				<ele>904.6</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65306" lon="12.18973">
+				<ele>904.5</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65312" lon="12.19021">
+				<ele>904.5</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6531261" lon="12.1902604">
+				<ele>904.5</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6531933" lon="12.1908095">
+				<ele>904.7</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65329" lon="12.1916">
+				<ele>905.1</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6535443" lon="12.1923043">
+				<ele>905.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65355" lon="12.19232">
+				<ele>905.9</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65361" lon="12.19249">
+				<ele>906.1</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65365" lon="12.19256">
+				<ele>906.3</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65385" lon="12.19291">
+				<ele>907</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65399" lon="12.1936">
+				<ele>908.1</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.654004" lon="12.1936546">
+				<ele>908.1</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6541321" lon="12.1941534">
+				<ele>909.1</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65418" lon="12.19434">
+				<ele>909.4</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65424" lon="12.19458">
+				<ele>909.9</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6542591" lon="12.1946535">
+				<ele>910</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65437" lon="12.19508">
+				<ele>910.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6543855" lon="12.1951538">
+				<ele>911</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65441" lon="12.19527">
+				<ele>911.2</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6545562" lon="12.1955843">
+				<ele>911.9</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6547446" lon="12.1959894">
+				<ele>912.9</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65481" lon="12.19613">
+				<ele>913.2</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6548976" lon="12.1964511">
+				<ele>913.9</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65496" lon="12.19668">
+				<ele>914.3</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6550255" lon="12.1969498">
+				<ele>914.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6551482" lon="12.1974546">
+				<ele>915.7</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65522" lon="12.19775">
+				<ele>916.2</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65528" lon="12.19797">
+				<ele>916.6</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6553" lon="12.19805">
+				<ele>916.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65537" lon="12.1983">
+				<ele>917.2</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6556625" lon="12.1987011">
+				<ele>918.3</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65572" lon="12.19878">
+				<ele>918.6</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6558921" lon="12.198997">
+				<ele>919.2</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65618" lon="12.19936">
+				<ele>920.4</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65623" lon="12.19947">
+				<ele>920.7</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65635" lon="12.19976">
+				<ele>921.4</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6564208" lon="12.2001926">
+				<ele>922.2</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65644" lon="12.20031">
+				<ele>922.5</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6565801" lon="12.2006403">
+				<ele>923.3</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6567595" lon="12.2010632">
+				<ele>924.5</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65686" lon="12.2013">
+				<ele>925.2</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65706" lon="12.20178">
+				<ele>926.6</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6572186" lon="12.202446">
+				<ele>928.4</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65731" lon="12.20283">
+				<ele>929.5</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6573394" lon="12.2029528">
+				<ele>929.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6574607" lon="12.2034592">
+				<ele>931.3</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65748" lon="12.20354">
+				<ele>931.6</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6576" lon="12.20371">
+				<ele>932.5</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6576684" lon="12.203804">
+				<ele>933</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65784" lon="12.20404">
+				<ele>934.3</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6578681" lon="12.2041618">
+				<ele>934.7</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6579" lon="12.2043">
+				<ele>935.2</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65792" lon="12.20436">
+				<ele>935.5</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6579979" lon="12.204658">
+				<ele>936.7</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6581277" lon="12.2051549">
+				<ele>938.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65821" lon="12.20547">
+				<ele>940.2</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6582536" lon="12.2056561">
+				<ele>941.1</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6583726" lon="12.2061648">
+				<ele>943.5</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65843" lon="12.20641">
+				<ele>944.7</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.658491" lon="12.2066742">
+				<ele>946</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65852" lon="12.2068">
+				<ele>946.7</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6586693" lon="12.2070892">
+				<ele>948.7</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65868" lon="12.20711">
+				<ele>948.9</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65881" lon="12.20723">
+				<ele>950.4</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65884" lon="12.20755">
+				<ele>952.1</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65892" lon="12.20789">
+				<ele>954.1</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65911" lon="12.20807">
+				<ele>956.4</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65913" lon="12.20809">
+				<ele>956.7</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.659188" lon="12.2082231">
+				<ele>957.7</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6593" lon="12.20848">
+				<ele>959.5</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6593343" lon="12.2086861">
+				<ele>960.7</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65935" lon="12.20878">
+				<ele>961.2</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6595382" lon="12.209028">
+				<ele>963.7</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65957" lon="12.20907">
+				<ele>964.1</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65967" lon="12.20926">
+				<ele>965.5</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.659736" lon="12.2094099">
+				<ele>966.6</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65978" lon="12.20951">
+				<ele>967.3</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6599226" lon="12.2098187">
+				<ele>969.4</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6601104" lon="12.2102251">
+				<ele>972.3</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6602982" lon="12.2106315">
+				<ele>975</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66051" lon="12.21109">
+				<ele>978</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66056" lon="12.21111">
+				<ele>978.5</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66059" lon="12.21099">
+				<ele>979.2</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66063" lon="12.21098">
+				<ele>979.6</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66077" lon="12.21099">
+				<ele>981</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6609" lon="12.21106">
+				<ele>982.3</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66099" lon="12.21123">
+				<ele>983.5</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66114" lon="12.21172">
+				<ele>986.3</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6612326" lon="12.2121289">
+				<ele>988.5</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66126" lon="12.21225">
+				<ele>989.2</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6612974" lon="12.2126758">
+				<ele>991.4</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6613464" lon="12.2132335">
+				<ele>994.3</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66139" lon="12.21373">
+				<ele>996.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6614002" lon="12.2137885">
+				<ele>997.1</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66146" lon="12.21413">
+				<ele>998.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66153" lon="12.21435">
+				<ele>1000.1</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66164" lon="12.21465">
+				<ele>1001.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6618582" lon="12.2151695">
+				<ele>1004.7</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6620366" lon="12.2155943">
+				<ele>1006.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.662215" lon="12.2160191">
+				<ele>1008.9</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66227" lon="12.21615">
+				<ele>1009.4</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6624101" lon="12.2164086">
+				<ele>1010.6</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6626126" lon="12.2167825">
+				<ele>1012.4</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66266" lon="12.21687">
+				<ele>1012.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6628058" lon="12.2171772">
+				<ele>1014.1</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66294" lon="12.21746">
+				<ele>1015.4</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66298" lon="12.21753">
+				<ele>1015.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6630048" lon="12.2175548">
+				<ele>1016</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66304" lon="12.21759">
+				<ele>1016.3</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66316" lon="12.21777">
+				<ele>1017.4</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66317" lon="12.21792">
+				<ele>1018</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6631776" lon="12.2179369">
+				<ele>1018.1</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6634" lon="12.21843">
+				<ele>1021</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66376" lon="12.21898">
+				<ele>1026.1</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6637949" lon="12.2190219">
+				<ele>1026.6</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6640289" lon="12.2193026">
+				<ele>1030</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66446" lon="12.21982">
+				<ele>1037</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66468" lon="12.22067">
+				<ele>1043.4</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66487" lon="12.22088">
+				<ele>1046</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66496" lon="12.2212">
+				<ele>1048.1</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6652" lon="12.22146">
+				<ele>1051</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6654" lon="12.22145">
+				<ele>1052.9</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66559" lon="12.22124">
+				<ele>1054.9</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66586" lon="12.22122">
+				<ele>1057.2</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6659809" lon="12.2211908">
+				<ele>1058.3</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66615" lon="12.22115">
+				<ele>1059.6</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66643" lon="12.22121">
+				<ele>1061.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6667634" lon="12.2209463">
+				<ele>1064.9</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6670155" lon="12.2207469">
+				<ele>1067.3</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6671" lon="12.22068">
+				<ele>1068.2</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6672743" lon="12.2205945">
+				<ele>1069.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6675365" lon="12.2204659">
+				<ele>1072.4</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66763" lon="12.22042">
+				<ele>1073.4</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6677972" lon="12.2203245">
+				<ele>1075</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66819" lon="12.2201">
+				<ele>1079.1</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66846" lon="12.21989">
+				<ele>1081.9</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66862" lon="12.21951">
+				<ele>1084.3</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66895" lon="12.21977">
+				<ele>1087.4</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66926" lon="12.21972">
+				<ele>1089.9</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.669516" lon="12.2194533">
+				<ele>1091.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66974" lon="12.21922">
+				<ele>1093.3</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6697578" lon="12.2192037">
+				<ele>1093.5</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6700046" lon="12.218977">
+				<ele>1094.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.67023" lon="12.21877">
+				<ele>1095.7</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6702533" lon="12.2187674">
+				<ele>1095.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.67041" lon="12.21875">
+				<ele>1096.2</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.67052" lon="12.21867">
+				<ele>1096.5</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.67069" lon="12.21885">
+				<ele>1096.7</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.67101" lon="12.21901">
+				<ele>1096.9</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.67117" lon="12.21938">
+				<ele>1096.7</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.671214" lon="12.2194148">
+				<ele>1096.7</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.67136" lon="12.21953">
+				<ele>1096.4</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6714734" lon="12.21953">
+				<ele>1096.2</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.67149" lon="12.21953">
+				<ele>1096.1</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.67164" lon="12.21979">
+				<ele>1095.6</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6716982" lon="12.2197997">
+				<ele>1095.5</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.67176" lon="12.21981">
+				<ele>1095.3</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.67193" lon="12.22034">
+				<ele>1094.3</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.67223" lon="12.22043">
+				<ele>1093.1</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.67236" lon="12.22057">
+				<ele>1092.5</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6726" lon="12.22063">
+				<ele>1091.4</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6726195" lon="12.2206446">
+				<ele>1091.3</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.67288" lon="12.22084">
+				<ele>1089.9</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.67308" lon="12.22111">
+				<ele>1088.7</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.67311" lon="12.22113">
+				<ele>1088.5</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.67315" lon="12.22115">
+				<ele>1088.3</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.67316" lon="12.22119">
+				<ele>1088.2</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.67317" lon="12.22128">
+				<ele>1088</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.67296" lon="12.22171">
+				<ele>1086.4</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6728422" lon="12.2218368">
+				<ele>1085.7</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.67283" lon="12.22185">
+				<ele>1085.6</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6726242" lon="12.2221693">
+				<ele>1084.2</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.67254" lon="12.2223">
+				<ele>1083.6</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.672393" lon="12.2224562">
+				<ele>1082.7</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.67238" lon="12.22247">
+				<ele>1082.7</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.67233" lon="12.22253">
+				<ele>1082.4</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6722" lon="12.22276">
+				<ele>1081.4</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6721859" lon="12.2228095">
+				<ele>1081.3</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.67212" lon="12.22304">
+				<ele>1080.6</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.67196" lon="12.22326">
+				<ele>1079.6</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.67186" lon="12.22335">
+				<ele>1079</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6718" lon="12.22337">
+				<ele>1078.6</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6714806" lon="12.2233506">
+				<ele>1076.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.67147" lon="12.22335">
+				<ele>1076.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.67134" lon="12.22338">
+				<ele>1076</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.671217" lon="12.2234538">
+				<ele>1075.3</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.67109" lon="12.22353">
+				<ele>1074.4</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.671" lon="12.22355">
+				<ele>1073.9</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.67093" lon="12.22359">
+				<ele>1073.4</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.67086" lon="12.22369">
+				<ele>1072.9</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.67076" lon="12.22389">
+				<ele>1072</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6706" lon="12.22411">
+				<ele>1070.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.67056" lon="12.22424">
+				<ele>1070.3</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6705352" lon="12.2242535">
+				<ele>1070.1</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.67045" lon="12.2243">
+				<ele>1069.5</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.67042" lon="12.22443">
+				<ele>1069.1</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.67028" lon="12.22465">
+				<ele>1067.9</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.67028" lon="12.22469">
+				<ele>1067.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6702" lon="12.22477">
+				<ele>1067.2</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.67016" lon="12.22477">
+				<ele>1066.9</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.67014" lon="12.22483">
+				<ele>1066.7</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6698698" lon="12.2250749">
+				<ele>1064.9</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66982" lon="12.22512">
+				<ele>1064.6</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66937" lon="12.22545">
+				<ele>1062.3</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66921" lon="12.22551">
+				<ele>1061.7</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6690955" lon="12.2255024">
+				<ele>1061.3</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66906" lon="12.2255">
+				<ele>1061.2</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66888" lon="12.22553">
+				<ele>1060.7</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6688269" lon="12.22553">
+				<ele>1060.5</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66867" lon="12.22553">
+				<ele>1060.2</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6685589" lon="12.2254942">
+				<ele>1059.9</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66836" lon="12.22543">
+				<ele>1059.6</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66811" lon="12.22541">
+				<ele>1059.3</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66776" lon="12.22525">
+				<ele>1059</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6676" lon="12.22513">
+				<ele>1058.9</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66752" lon="12.22511">
+				<ele>1058.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.667503" lon="12.22511">
+				<ele>1058.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66738" lon="12.22511">
+				<ele>1058.6</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6672354" lon="12.2250643">
+				<ele>1058.5</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66719" lon="12.22505">
+				<ele>1058.4</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.666982" lon="12.2248782">
+				<ele>1058.2</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66696" lon="12.22486">
+				<ele>1058.1</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66667" lon="12.22483">
+				<ele>1057.7</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66655" lon="12.22479">
+				<ele>1057.5</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6665" lon="12.2248">
+				<ele>1057.4</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6661903" lon="12.2249858">
+				<ele>1056.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.666" lon="12.2251">
+				<ele>1056.4</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66592" lon="12.22513">
+				<ele>1056.2</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6658" lon="12.22523">
+				<ele>1056</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66551" lon="12.22526">
+				<ele>1055.4</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6654019" lon="12.2252918">
+				<ele>1055.2</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66534" lon="12.22531">
+				<ele>1055.1</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6651365" lon="12.225387">
+				<ele>1054.6</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6648715" lon="12.2254873">
+				<ele>1054.1</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6646" lon="12.22559">
+				<ele>1053.6</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6645" lon="12.22561">
+				<ele>1053.4</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6643438" lon="12.2257019">
+				<ele>1053.1</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66433" lon="12.22571">
+				<ele>1053.1</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66413" lon="12.22573">
+				<ele>1052.7</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6640766" lon="12.2257551">
+				<ele>1052.6</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66396" lon="12.22581">
+				<ele>1052.3</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.663811" lon="12.2258414">
+				<ele>1052</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66377" lon="12.22585">
+				<ele>1051.9</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66364" lon="12.22586">
+				<ele>1051.6</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6635429" lon="12.2258881">
+				<ele>1051.3</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6632762" lon="12.2259653">
+				<ele>1050.6</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66326" lon="12.22597">
+				<ele>1050.6</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66308" lon="12.22605">
+				<ele>1050</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6630156" lon="12.2261016">
+				<ele>1049.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66298" lon="12.22613">
+				<ele>1049.7</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66279" lon="12.22621">
+				<ele>1049</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6627536" lon="12.2262282">
+				<ele>1048.9</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66239" lon="12.22641">
+				<ele>1047.5</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66206" lon="12.22676">
+				<ele>1046</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6620052" lon="12.2268321">
+				<ele>1045.7</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66187" lon="12.22701">
+				<ele>1045.1</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6617805" lon="12.2271442">
+				<ele>1044.6</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66173" lon="12.22722">
+				<ele>1044.3</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66162" lon="12.22739">
+				<ele>1043.7</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6615716" lon="12.2274989">
+				<ele>1043.4</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66154" lon="12.22757">
+				<ele>1043.2</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66139" lon="12.2278">
+				<ele>1042.4</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6613626" lon="12.2278537">
+				<ele>1042.2</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66114" lon="12.22829">
+				<ele>1040.9</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66105" lon="12.2285">
+				<ele>1040.3</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66094" lon="12.22882">
+				<ele>1039.5</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66092" lon="12.22896">
+				<ele>1039.2</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6608693" lon="12.2291714">
+				<ele>1038.7</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6608" lon="12.22946">
+				<ele>1038</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66077" lon="12.22969">
+				<ele>1037.6</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66067" lon="12.23004">
+				<ele>1036.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6606265" lon="12.230176">
+				<ele>1036.5</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66059" lon="12.23029">
+				<ele>1036.2</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.660508" lon="12.2306835">
+				<ele>1035.5</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66049" lon="12.23077">
+				<ele>1035.3</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.660426" lon="12.231223">
+				<ele>1034.6</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66036" lon="12.23169">
+				<ele>1034</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6603394" lon="12.2317571">
+				<ele>1033.9</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66032" lon="12.23182">
+				<ele>1033.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66024" lon="12.23226">
+				<ele>1033.3</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6602339" lon="12.2322766">
+				<ele>1033.3</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66017" lon="12.23245">
+				<ele>1033.1</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6601236" lon="12.2327837">
+				<ele>1032.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66012" lon="12.23281">
+				<ele>1032.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65998" lon="12.23328">
+				<ele>1032.6</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65995" lon="12.23332">
+				<ele>1032.6</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65994" lon="12.23346">
+				<ele>1032.6</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65989" lon="12.23345">
+				<ele>1032.6</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65991" lon="12.23345">
+				<ele>1032.6</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65973" lon="12.23317">
+				<ele>1032.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65965" lon="12.23296">
+				<ele>1032.9</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65955" lon="12.23256">
+				<ele>1033.2</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6595235" lon="12.2324431">
+				<ele>1033.3</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65943" lon="12.23203">
+				<ele>1033.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6594026" lon="12.231937">
+				<ele>1033.9</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65933" lon="12.23169">
+				<ele>1034.3</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65927" lon="12.23152">
+				<ele>1034.5</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6592587" lon="12.2314597">
+				<ele>1034.6</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65921" lon="12.2312">
+				<ele>1035</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6591413" lon="12.2309511">
+				<ele>1035.3</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65905" lon="12.23062">
+				<ele>1035.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6589944" lon="12.2304778">
+				<ele>1036</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65896" lon="12.23039">
+				<ele>1036.2</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65889" lon="12.23016">
+				<ele>1036.5</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6588401" lon="12.2300138">
+				<ele>1036.7</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65875" lon="12.22975">
+				<ele>1037</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6586723" lon="12.2295714">
+				<ele>1037.2</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65865" lon="12.22952">
+				<ele>1037.2</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65858" lon="12.22913">
+				<ele>1037.6</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6585625" lon="12.2290584">
+				<ele>1037.6</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65848" lon="12.22872">
+				<ele>1037.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6584261" lon="12.2285717">
+				<ele>1037.9</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6582624" lon="12.2281215">
+				<ele>1038</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65808" lon="12.22762">
+				<ele>1038</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65793" lon="12.22683">
+				<ele>1037.7</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6578834" lon="12.2266344">
+				<ele>1037.7</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65783" lon="12.22641">
+				<ele>1037.6</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6577868" lon="12.2261073">
+				<ele>1037.5</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65771" lon="12.22557">
+				<ele>1037.3</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6575697" lon="12.2250789">
+				<ele>1037.1</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65755" lon="12.22501">
+				<ele>1037</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6575" lon="12.22468">
+				<ele>1036.9</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6574887" lon="12.2245417">
+				<ele>1036.9</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6574432" lon="12.2239827">
+				<ele>1036.6</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65743" lon="12.22382">
+				<ele>1036.6</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65738" lon="12.22347">
+				<ele>1036.4</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65735" lon="12.22298">
+				<ele>1036.2</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65738" lon="12.22272">
+				<ele>1036.1</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6574649" lon="12.222352">
+				<ele>1036</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6575" lon="12.2222">
+				<ele>1035.9</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6576352" lon="12.2219217">
+				<ele>1035.7</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65767" lon="12.22185">
+				<ele>1035.6</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65775" lon="12.22157">
+				<ele>1035.4</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6577921" lon="12.2214647">
+				<ele>1035.3</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65783" lon="12.22137">
+				<ele>1035.1</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65792" lon="12.22107">
+				<ele>1034.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6579488" lon="12.2210056">
+				<ele>1034.7</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65813" lon="12.2206">
+				<ele>1034.1</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65819" lon="12.22037">
+				<ele>1033.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65823" lon="12.22012">
+				<ele>1033.4</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6582423" lon="12.220076">
+				<ele>1033.4</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6583787" lon="12.219587">
+				<ele>1032.5</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65847" lon="12.21926">
+				<ele>1031.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6585293" lon="12.2191198">
+				<ele>1031.5</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65869" lon="12.21874">
+				<ele>1030.5</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6587059" lon="12.2186922">
+				<ele>1030.3</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6588607" lon="12.218228">
+				<ele>1029</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65892" lon="12.21805">
+				<ele>1028.4</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6590269" lon="12.2177827">
+				<ele>1027.4</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65908" lon="12.21765">
+				<ele>1026.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6591771" lon="12.2173135">
+				<ele>1025.5</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65923" lon="12.21713">
+				<ele>1024.7</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6593306" lon="12.2168484">
+				<ele>1023.4</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65943" lon="12.21657">
+				<ele>1021.9</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6594764" lon="12.2163742">
+				<ele>1021</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6595966" lon="12.2158667">
+				<ele>1018.4</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65961" lon="12.21581">
+				<ele>1018.1</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65967" lon="12.21561">
+				<ele>1016.9</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6597154" lon="12.2153605">
+				<ele>1015.5</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65973" lon="12.21528">
+				<ele>1015</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65981" lon="12.21509">
+				<ele>1013.7</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65984" lon="12.21487">
+				<ele>1012.4</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6599" lon="12.21462">
+				<ele>1010.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.659976" lon="12.214384">
+				<ele>1009.1</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66009" lon="12.21403">
+				<ele>1006.5</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6602" lon="12.21361">
+				<ele>1003.6</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66033" lon="12.21286">
+				<ele>998.5</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66037" lon="12.21252">
+				<ele>996.3</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66035" lon="12.21246">
+				<ele>995.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66032" lon="12.21252">
+				<ele>995.2</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66032" lon="12.21258">
+				<ele>994.9</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66035" lon="12.21265">
+				<ele>994.2</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66035" lon="12.21265">
+				<ele>994.2</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66032" lon="12.21275">
+				<ele>993.5</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66035" lon="12.21269">
+				<ele>992.9</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66038" lon="12.21267">
+				<ele>992.5</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6603952" lon="12.2124795">
+				<ele>991.2</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6604" lon="12.21242">
+				<ele>990.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66045" lon="12.21206">
+				<ele>988.4</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6604565" lon="12.2119289">
+				<ele>987.5</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6604848" lon="12.2113649">
+				<ele>983.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66049" lon="12.21126">
+				<ele>983.1</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66045" lon="12.21059">
+				<ele>978.6</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66042" lon="12.21042">
+				<ele>977.4</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66037" lon="12.21032">
+				<ele>976.5</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66019" lon="12.20984">
+				<ele>972.5</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.66001" lon="12.20959">
+				<ele>969.7</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6599829" lon="12.2095134">
+				<ele>969.1</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65995" lon="12.20942">
+				<ele>968.4</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65989" lon="12.20933">
+				<ele>967.5</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6597668" lon="12.2091883">
+				<ele>965.7</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65969" lon="12.2091">
+				<ele>964.7</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65956" lon="12.20881">
+				<ele>962.4</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65935" lon="12.2084813">
+				<ele>959.3</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65933" lon="12.20845">
+				<ele>959</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65923" lon="12.20818">
+				<ele>957.1</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6591678" lon="12.2080681">
+				<ele>956.2</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65908" lon="12.20791">
+				<ele>955</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65901" lon="12.20781">
+				<ele>954.1</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65882" lon="12.20739">
+				<ele>951.1</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6586243" lon="12.2068246">
+				<ele>947.6</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65855" lon="12.20661">
+				<ele>946.4</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6584762" lon="12.2063516">
+				<ele>945</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65841" lon="12.20612">
+				<ele>943.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65836" lon="12.20601">
+				<ele>943.1</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6583085" lon="12.2059144">
+				<ele>942.5</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65829" lon="12.20588">
+				<ele>942.2</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65821" lon="12.20562">
+				<ele>940.9</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65815" lon="12.2055">
+				<ele>940.2</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6581431" lon="12.2054726">
+				<ele>940.1</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6580177" lon="12.2049708">
+				<ele>937.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65799" lon="12.20486">
+				<ele>937.3</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65794" lon="12.20474">
+				<ele>936.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6578645" lon="12.2045067">
+				<ele>935.7</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65783" lon="12.2044">
+				<ele>935.3</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6577389" lon="12.2040063">
+				<ele>933.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6576209" lon="12.2034966">
+				<ele>932.1</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65758" lon="12.20332">
+				<ele>931.6</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6574829" lon="12.2030109">
+				<ele>930.6</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65736" lon="12.20262">
+				<ele>929.3</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6573268" lon="12.2025508">
+				<ele>929.1</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65713" lon="12.20214">
+				<ele>927.6</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65707" lon="12.20196">
+				<ele>927</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6570001" lon="12.2016639">
+				<ele>926.2</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6569" lon="12.20124">
+				<ele>925.2</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6568759" lon="12.2011613">
+				<ele>925</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6567302" lon="12.2006844">
+				<ele>923.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65657" lon="12.20016">
+				<ele>922.6</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65646" lon="12.19986">
+				<ele>921.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65632" lon="12.19958">
+				<ele>921.2</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65623" lon="12.19948">
+				<ele>920.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6561949" lon="12.1994557">
+				<ele>920.7</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6561" lon="12.19939">
+				<ele>920.3</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.656" lon="12.19928">
+				<ele>920</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6559606" lon="12.1991947">
+				<ele>919.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65582" lon="12.19889">
+				<ele>919.1</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6557615" lon="12.1988191">
+				<ele>918.9</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65549" lon="12.19849">
+				<ele>917.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65535" lon="12.19814">
+				<ele>917.1</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65529" lon="12.19794">
+				<ele>916.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6552132" lon="12.1976327">
+				<ele>916.2</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65519" lon="12.19754">
+				<ele>916.1</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65511" lon="12.19731">
+				<ele>915.6</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6550752" lon="12.1971487">
+				<ele>915.3</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.655" lon="12.1968">
+				<ele>914.7</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6549538" lon="12.1966437">
+				<ele>914.4</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65487" lon="12.19636">
+				<ele>913.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6548263" lon="12.196146">
+				<ele>913.4</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65477" lon="12.19587">
+				<ele>912.9</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6547007" lon="12.1956468">
+				<ele>912.4</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65459" lon="12.19529">
+				<ele>911.6</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6545629" lon="12.1951613">
+				<ele>911.4</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65455" lon="12.1951">
+				<ele>911.3</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6544136" lon="12.1946907">
+				<ele>910.4</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65427" lon="12.19426">
+				<ele>909.5</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.654256" lon="12.1942319">
+				<ele>909.4</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65421" lon="12.19414">
+				<ele>909.2</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65405" lon="12.19389">
+				<ele>908.5</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65395" lon="12.19367">
+				<ele>908.1</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6538786" lon="12.193438">
+				<ele>907.6</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65387" lon="12.19341">
+				<ele>907.6</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65376" lon="12.19295">
+				<ele>906.9</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65363" lon="12.19257">
+				<ele>906.3</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.653602" lon="12.1924685">
+				<ele>906.1</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.653467" lon="12.1919778">
+				<ele>905.6</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65333" lon="12.19148">
+				<ele>905.1</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65313" lon="12.19052">
+				<ele>904.6</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6530338" lon="12.1899083">
+				<ele>904.5</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65299" lon="12.18963">
+				<ele>904.5</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6529638" lon="12.1893617">
+				<ele>904.5</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65287" lon="12.1884">
+				<ele>904.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65287" lon="12.18803">
+				<ele>904.9</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6529" lon="12.18785">
+				<ele>905</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65293" lon="12.18775">
+				<ele>905</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65295" lon="12.18743">
+				<ele>905.1</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65301" lon="12.18723">
+				<ele>905.1</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6531" lon="12.18706">
+				<ele>905.1</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65316" lon="12.18697">
+				<ele>905.1</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.653251" lon="12.1868963">
+				<ele>905.1</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65337" lon="12.1868">
+				<ele>905.1</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65342" lon="12.18672">
+				<ele>905</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6534927" lon="12.1866553">
+				<ele>905</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65351" lon="12.18664">
+				<ele>905</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65368" lon="12.18629">
+				<ele>904.7</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6536858" lon="12.186266">
+				<ele>904.7</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65375" lon="12.186">
+				<ele>904.4</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65377" lon="12.186">
+				<ele>904.4</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65377" lon="12.186">
+				<ele>904.4</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6537879" lon="12.1857766">
+				<ele>904.2</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65379" lon="12.18575">
+				<ele>904.2</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6539" lon="12.18573">
+				<ele>904</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65396" lon="12.18566">
+				<ele>903.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65403" lon="12.18538">
+				<ele>903.5</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65415" lon="12.18475">
+				<ele>902.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6541606" lon="12.1844489">
+				<ele>902.5</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65417" lon="12.18418">
+				<ele>902.3</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.654207" lon="12.1838929">
+				<ele>902</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65425" lon="12.18356">
+				<ele>901.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.654288" lon="12.1833529">
+				<ele>901.7</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65434" lon="12.18307">
+				<ele>901.5</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6543947" lon="12.1828328">
+				<ele>901.3</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65446" lon="12.18255">
+				<ele>901.2</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6545226" lon="12.1823345">
+				<ele>901</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65455" lon="12.18224">
+				<ele>901</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6545569" lon="12.1817839">
+				<ele>900.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65456" lon="12.18158">
+				<ele>900.7</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65459" lon="12.18121">
+				<ele>900.5</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65463" lon="12.18085">
+				<ele>900.4</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6546692" lon="12.1806843">
+				<ele>900.3</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65476" lon="12.1803">
+				<ele>900.1</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6547661" lon="12.1801628">
+				<ele>900</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65479" lon="12.17963">
+				<ele>899.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6547941" lon="12.1795993">
+				<ele>899.7</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65483" lon="12.17933">
+				<ele>899.6</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6548367" lon="12.1790429">
+				<ele>899.4</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65484" lon="12.1789">
+				<ele>899.3</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65488" lon="12.17857">
+				<ele>899.2</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6548968" lon="12.1784945">
+				<ele>899.1</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.655" lon="12.17803">
+				<ele>898.9</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6550056" lon="12.1779771">
+				<ele>898.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65507" lon="12.17737">
+				<ele>898.6</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65507" lon="12.17629">
+				<ele>898.3</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6550295" lon="12.1757301">
+				<ele>898.3</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65501" lon="12.17546">
+				<ele>898.2</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6550131" lon="12.1751662">
+				<ele>898.2</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6550191" lon="12.1745993">
+				<ele>898</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6550252" lon="12.1740324">
+				<ele>897.7</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65503" lon="12.17358">
+				<ele>897.4</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6550225" lon="12.1734665">
+				<ele>897.4</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6549856" lon="12.1729047">
+				<ele>897</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65498" lon="12.17282">
+				<ele>896.9</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65499" lon="12.17236">
+				<ele>896.5</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6549918" lon="12.1723393">
+				<ele>896.5</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.655041" lon="12.1717818">
+				<ele>895.9</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65505" lon="12.17168">
+				<ele>895.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65503" lon="12.17108">
+				<ele>895.1</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65491" lon="12.17052">
+				<ele>894.7</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65484" lon="12.17032">
+				<ele>894.5</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65475" lon="12.17013">
+				<ele>894.3</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65443" lon="12.16967">
+				<ele>893.6</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6543669" lon="12.1695439">
+				<ele>893.5</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65436" lon="12.16953">
+				<ele>893.5</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6541505" lon="12.169207">
+				<ele>892.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65412" lon="12.16916">
+				<ele>892.7</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65395" lon="12.16886">
+				<ele>892</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6539462" lon="12.1688411">
+				<ele>892</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65394" lon="12.16881">
+				<ele>891.9</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6537255" lon="12.1685268">
+				<ele>891.1</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65369" lon="12.16848">
+				<ele>890.9</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65361" lon="12.16838">
+				<ele>890.6</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65357" lon="12.16831">
+				<ele>890.4</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6535017" lon="12.1682132">
+				<ele>890</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65333" lon="12.16797">
+				<ele>889.1</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6532818" lon="12.1678867">
+				<ele>888.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65322" lon="12.16778">
+				<ele>888.4</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65311" lon="12.16764">
+				<ele>887.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65282" lon="12.16744">
+				<ele>886.2</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65279" lon="12.1674">
+				<ele>886</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6525949" lon="12.1670424">
+				<ele>884.7</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65249" lon="12.16685">
+				<ele>884</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6524115" lon="12.1666314">
+				<ele>883.3</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65235" lon="12.16646">
+				<ele>882.9</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65222" lon="12.16622">
+				<ele>882.2</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65218" lon="12.16622">
+				<ele>882.2</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65201" lon="12.16643">
+				<ele>882</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65194" lon="12.1666">
+				<ele>881.9</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65189" lon="12.16668">
+				<ele>881.9</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65188" lon="12.16677">
+				<ele>881.9</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.6519" lon="12.16677">
+				<ele>881.9</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+			<trkpt lat="61.65194" lon="12.16687">
+				<ele>881.8</ele>
+				<time>2000-01-01T00:00:00Z</time>
+			</trkpt>
+		</trkseg>
+	</trk>
 </gpx>
