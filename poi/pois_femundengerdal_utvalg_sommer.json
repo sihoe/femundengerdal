@@ -17,12 +17,12 @@
       "label": "Anløp Fæmund II",
       "file": "symbols-anlop-femund.svg",
       "categories": [
-        "transport",
-        "attraksjoner"
+        "attraksjoner",
+        "aktiviteter",
+        "transport"
       ],
       "seasons": [
-        "summer",
-        "winter"
+        "summer"
       ]
     },
     "bade": {
@@ -32,8 +32,7 @@
         "aktiviteter"
       ],
       "seasons": [
-        "summer",
-        "winter"
+        "summer"
       ]
     },
     "badstue": {
@@ -51,8 +50,8 @@
       "label": "Bensin",
       "file": "symbols-bensin.svg",
       "categories": [
-        "tjenester",
-        "transport"
+        "transport",
+        "tjenester"
       ],
       "seasons": [
         "summer",
@@ -119,12 +118,10 @@
       "label": "Båtutslipp",
       "file": "symbols-baatutslipp.svg",
       "categories": [
-        "tjenester",
-        "transport"
+        "tjenester"
       ],
       "seasons": [
-        "summer",
-        "winter"
+        "summer"
       ]
     },
     "telt": {
@@ -486,14 +483,7 @@
       "label": "Sykkelkart",
       "categories": [
         "overnatting",
-        "spisesteder",
-        "handel",
-        "attraksjoner",
-        "aktiviteter",
-        "fiske",
-        "transport",
-        "tjenester",
-        "arrangementer"
+        "aktiviteter"
       ],
       "layers": {
         "sykkelturer": true,
@@ -520,14 +510,9 @@
       "label": "Fotturkart",
       "categories": [
         "overnatting",
-        "spisesteder",
         "handel",
-        "attraksjoner",
         "aktiviteter",
-        "fiske",
-        "transport",
-        "tjenester",
-        "arrangementer"
+        "transport"
       ],
       "layers": {
         "sykkelturer": false,
@@ -540,14 +525,7 @@
       "label": "Fiskekart",
       "categories": [
         "overnatting",
-        "spisesteder",
-        "handel",
-        "attraksjoner",
-        "aktiviteter",
-        "fiske",
-        "transport",
-        "tjenester",
-        "arrangementer"
+        "fiske"
       ],
       "layers": {
         "sykkelturer": false,
@@ -564,13 +542,11 @@
         "handel",
         "attraksjoner",
         "aktiviteter",
-        "fiske",
         "transport",
-        "tjenester",
         "arrangementer"
       ],
       "layers": {
-        "sykkelturer": true,
+        "sykkelturer": false,
         "fotturer": false,
         "fiskevann": false
       },
@@ -604,13 +580,11 @@
         "handel",
         "attraksjoner",
         "aktiviteter",
-        "fiske",
         "transport",
-        "tjenester",
         "arrangementer"
       ],
       "layers": {
-        "sykkelturer": true,
+        "sykkelturer": false,
         "fotturer": false,
         "fiskevann": false
       },
