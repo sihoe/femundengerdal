@@ -1,0 +1,780 @@
+{
+  "schemaVersion": 1,
+  "season": "summer",
+  "actorSource": {
+    "url": "https://femundengerdal-poi-utvalg.sigrid916531.chatgpt.site/api/map-data",
+    "preset": "alt-kartinnhold-sommer"
+  },
+  "categories": [
+    "overnatting",
+    "spisesteder",
+    "handel",
+    "aktiviteter",
+    "attraksjoner",
+    "arrangementer",
+    "transport",
+    "fiske",
+    "andre"
+  ],
+  "availableLayers": [
+    "sykkelruter",
+    "fotturer",
+    "kanoruter",
+    "fiskeplasser",
+    "fiskekortomrader",
+    "anlopssteder",
+    "badeplasser",
+    "verneomrader"
+  ],
+  "views": {
+    "hovedkart": {
+      "title": "Hovedkart",
+      "enabledCategories": [
+        "overnatting",
+        "spisesteder",
+        "handel",
+        "aktiviteter",
+        "attraksjoner",
+        "arrangementer",
+        "transport",
+        "fiske",
+        "andre"
+      ],
+      "enabledLayers": [
+        "anlopssteder",
+        "fiskeplasser",
+        "fiskekortomrader"
+      ],
+      "startAt": "destination",
+      "availableFilters": [
+        "overnatting",
+        "spisesteder",
+        "handel",
+        "aktiviteter",
+        "attraksjoner",
+        "arrangementer",
+        "transport",
+        "fiske",
+        "sykkelturer",
+        "fotturer",
+        "kano-bat",
+        "badeplasser",
+        "andre"
+      ],
+      "enabledFilters": [
+        "overnatting",
+        "spisesteder",
+        "handel",
+        "aktiviteter",
+        "attraksjoner",
+        "arrangementer",
+        "transport",
+        "fiske",
+        "andre"
+      ]
+    },
+    "sykkel": {
+      "title": "Sykkel",
+      "enabledCategories": [
+        "overnatting",
+        "aktiviteter"
+      ],
+      "enabledLayers": [
+        "sykkelruter"
+      ],
+      "startAt": "destination",
+      "availableFilters": [
+        "overnatting",
+        "spisesteder",
+        "handel",
+        "aktiviteter",
+        "attraksjoner",
+        "arrangementer",
+        "transport",
+        "fiske",
+        "sykkelturer",
+        "fotturer",
+        "kano-bat",
+        "badeplasser",
+        "andre"
+      ],
+      "enabledFilters": [
+        "overnatting",
+        "aktiviteter",
+        "sykkelturer"
+      ]
+    },
+    "fiske": {
+      "title": "Fiske",
+      "enabledCategories": [],
+      "enabledLayers": [
+        "fiskeplasser"
+      ],
+      "startAt": "destination",
+      "availableFilters": [
+        "overnatting",
+        "spisesteder",
+        "handel",
+        "aktiviteter",
+        "attraksjoner",
+        "arrangementer",
+        "transport",
+        "fiske",
+        "sykkelturer",
+        "fotturer",
+        "kano-bat",
+        "badeplasser",
+        "andre"
+      ],
+      "enabledFilters": [
+        "fiske"
+      ]
+    },
+    "vandre": {
+      "title": "Vandre",
+      "enabledCategories": [
+        "overnatting",
+        "aktiviteter"
+      ],
+      "enabledLayers": [
+        "fotturer"
+      ],
+      "startAt": "destination",
+      "availableFilters": [
+        "overnatting",
+        "spisesteder",
+        "handel",
+        "aktiviteter",
+        "attraksjoner",
+        "arrangementer",
+        "transport",
+        "fiske",
+        "sykkelturer",
+        "fotturer",
+        "kano-bat",
+        "badeplasser",
+        "andre"
+      ],
+      "enabledFilters": [
+        "overnatting",
+        "aktiviteter",
+        "fotturer"
+      ]
+    },
+    "kano": {
+      "title": "Kano",
+      "enabledCategories": [
+        "overnatting",
+        "aktiviteter"
+      ],
+      "enabledLayers": [
+        "kanoruter"
+      ],
+      "featuredSymbols": [
+        "kano",
+        "baatutleie",
+        "baatutslipp"
+      ],
+      "startAt": "destination",
+      "availableFilters": [
+        "overnatting",
+        "spisesteder",
+        "handel",
+        "aktiviteter",
+        "attraksjoner",
+        "arrangementer",
+        "transport",
+        "fiske",
+        "sykkelturer",
+        "fotturer",
+        "kano-bat",
+        "badeplasser",
+        "andre"
+      ],
+      "enabledFilters": [
+        "overnatting",
+        "aktiviteter",
+        "kano-bat"
+      ]
+    },
+    "faemund2": {
+      "title": "Fæmund II",
+      "enabledCategories": [
+        "overnatting",
+        "aktiviteter"
+      ],
+      "enabledLayers": [
+        "anlopssteder"
+      ],
+      "startAt": "stops",
+      "focusOn": "stop-and-nearby-offers",
+      "operatorId": "ms-faemund-ll-wp-5741",
+      "availableFilters": [
+        "overnatting",
+        "spisesteder",
+        "handel",
+        "aktiviteter",
+        "attraksjoner",
+        "arrangementer",
+        "transport",
+        "fiske",
+        "sykkelturer",
+        "fotturer",
+        "kano-bat",
+        "badeplasser",
+        "andre"
+      ],
+      "enabledFilters": [
+        "overnatting",
+        "aktiviteter"
+      ]
+    },
+    "base": {
+      "title": "Basekart",
+      "enabledCategories": [
+        "overnatting",
+        "spisesteder",
+        "handel",
+        "aktiviteter",
+        "attraksjoner",
+        "arrangementer",
+        "transport",
+        "fiske",
+        "andre"
+      ],
+      "enabledLayers": [
+        "anlopssteder",
+        "fiskeplasser",
+        "fiskekortomrader"
+      ],
+      "startAt": "base",
+      "availableFilters": [
+        "overnatting",
+        "spisesteder",
+        "handel",
+        "aktiviteter",
+        "attraksjoner",
+        "arrangementer",
+        "transport",
+        "fiske",
+        "sykkelturer",
+        "fotturer",
+        "kano-bat",
+        "badeplasser",
+        "andre"
+      ],
+      "enabledFilters": [
+        "overnatting",
+        "spisesteder",
+        "handel",
+        "aktiviteter",
+        "attraksjoner",
+        "arrangementer",
+        "transport",
+        "fiske",
+        "andre"
+      ]
+    },
+    "badeplasser": {
+      "title": "Badeplasser",
+      "startAt": "destination",
+      "availableFilters": [
+        "overnatting",
+        "spisesteder",
+        "handel",
+        "aktiviteter",
+        "attraksjoner",
+        "arrangementer",
+        "transport",
+        "fiske",
+        "sykkelturer",
+        "fotturer",
+        "kano-bat",
+        "badeplasser",
+        "andre"
+      ],
+      "enabledFilters": [
+        "overnatting",
+        "aktiviteter",
+        "badeplasser"
+      ],
+      "enabledCategories": [
+        "overnatting",
+        "aktiviteter"
+      ],
+      "enabledLayers": [
+        "badeplasser"
+      ]
+    },
+    "spisesteder": {
+      "title": "Spisesteder",
+      "startAt": "destination",
+      "availableFilters": [
+        "overnatting",
+        "spisesteder",
+        "handel",
+        "aktiviteter",
+        "attraksjoner",
+        "arrangementer",
+        "transport",
+        "fiske",
+        "sykkelturer",
+        "fotturer",
+        "kano-bat",
+        "badeplasser",
+        "andre"
+      ],
+      "enabledFilters": [
+        "spisesteder"
+      ],
+      "enabledCategories": [
+        "spisesteder"
+      ],
+      "enabledLayers": []
+    },
+    "overnatting": {
+      "title": "Overnatting",
+      "startAt": "destination",
+      "availableFilters": [
+        "overnatting",
+        "spisesteder",
+        "handel",
+        "aktiviteter",
+        "attraksjoner",
+        "arrangementer",
+        "transport",
+        "fiske",
+        "sykkelturer",
+        "fotturer",
+        "kano-bat",
+        "badeplasser",
+        "andre"
+      ],
+      "enabledFilters": [
+        "overnatting"
+      ],
+      "enabledCategories": [
+        "overnatting"
+      ],
+      "enabledLayers": []
+    },
+    "severdigheter": {
+      "title": "Severdigheter",
+      "startAt": "destination",
+      "availableFilters": [
+        "overnatting",
+        "spisesteder",
+        "handel",
+        "aktiviteter",
+        "attraksjoner",
+        "arrangementer",
+        "transport",
+        "fiske",
+        "sykkelturer",
+        "fotturer",
+        "kano-bat",
+        "badeplasser",
+        "andre"
+      ],
+      "enabledFilters": [
+        "attraksjoner"
+      ],
+      "enabledCategories": [
+        "attraksjoner"
+      ],
+      "enabledLayers": []
+    },
+    "vern": {
+      "title": "Nasjonalparker og verneområder",
+      "availableFilters": [],
+      "enabledFilters": [],
+      "enabledCategories": [],
+      "enabledLayers": [
+        "verneomrader"
+      ],
+      "startAt": "protected-areas",
+      "data": "vern-engerdal.geojson"
+    }
+  },
+  "bases": [
+    {
+      "id": "femundsmarka",
+      "name": "Femundsmarka nasjonalpark",
+      "areaBounds": [
+        [
+          62.12,
+          11.72
+        ],
+        [
+          62.58,
+          12.28
+        ]
+      ],
+      "openingBounds": [
+        [
+          62.125,
+          11.9
+        ],
+        [
+          62.3,
+          12.07
+        ]
+      ],
+      "hikeNumbers": [
+        "3"
+      ]
+    },
+    {
+      "id": "elga",
+      "name": "Elgåområdet",
+      "areaBounds": [
+        [
+          62.07,
+          11.87
+        ],
+        [
+          62.31,
+          12.19
+        ]
+      ],
+      "openingBounds": [
+        [
+          62.089,
+          11.867
+        ],
+        [
+          62.174,
+          12.066
+        ]
+      ],
+      "hikeNumbers": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    {
+      "id": "gutulia",
+      "name": "Gutulia nasjonalpark",
+      "areaBounds": [
+        [
+          61.995,
+          12.065
+        ],
+        [
+          62.088,
+          12.215
+        ]
+      ],
+      "openingBounds": [
+        [
+          61.995,
+          12.065
+        ],
+        [
+          62.088,
+          12.215
+        ]
+      ],
+      "hikeNumbers": [
+        "5"
+      ]
+    },
+    {
+      "id": "somadalen",
+      "name": "Sømådalsområdet",
+      "areaBounds": [
+        [
+          62.025,
+          11.51
+        ],
+        [
+          62.315,
+          11.93
+        ]
+      ],
+      "openingBounds": [
+        [
+          62.048,
+          11.55
+        ],
+        [
+          62.313,
+          11.917
+        ]
+      ],
+      "hikeNumbers": [
+        "6",
+        "7"
+      ]
+    },
+    {
+      "id": "drevsjo",
+      "name": "Drevsjøområdet",
+      "areaBounds": [
+        [
+          61.85,
+          11.89
+        ],
+        [
+          62.085,
+          12.215
+        ]
+      ],
+      "openingBounds": [
+        [
+          61.811,
+          11.949
+        ],
+        [
+          61.971,
+          12.109
+        ]
+      ],
+      "hikeNumbers": [
+        "11"
+      ]
+    },
+    {
+      "id": "solenstua-galten",
+      "name": "Sølenstua–Galten",
+      "areaBounds": [
+        [
+          61.785,
+          11.5
+        ],
+        [
+          61.985,
+          11.97
+        ]
+      ],
+      "openingBounds": [
+        [
+          61.809,
+          11.514
+        ],
+        [
+          61.892,
+          11.878
+        ]
+      ],
+      "hikeNumbers": [
+        "8",
+        "9",
+        "10",
+        "21"
+      ]
+    },
+    {
+      "id": "engerdal",
+      "name": "Engerdalsområdet",
+      "areaBounds": [
+        [
+          61.645,
+          11.83
+        ],
+        [
+          61.882,
+          12.22
+        ]
+      ],
+      "openingBounds": [
+        [
+          61.738,
+          11.881
+        ],
+        [
+          61.822,
+          12.141
+        ]
+      ],
+      "hikeNumbers": [
+        "12",
+        "13",
+        "14",
+        "15",
+        "22"
+      ]
+    },
+    {
+      "id": "elvdalen",
+      "name": "Elvdalen",
+      "areaBounds": [
+        [
+          61.59,
+          11.745
+        ],
+        [
+          61.762,
+          12.012
+        ]
+      ],
+      "openingBounds": [
+        [
+          61.653,
+          11.748
+        ],
+        [
+          61.755,
+          11.951
+        ]
+      ],
+      "hikeNumbers": [
+        "16",
+        "17"
+      ]
+    },
+    {
+      "id": "hyllerasen-heggeriset",
+      "name": "Hylleråsen–Heggeriset",
+      "areaBounds": [
+        [
+          61.53,
+          11.92
+        ],
+        [
+          61.69,
+          12.25
+        ]
+      ],
+      "openingBounds": [
+        [
+          61.53,
+          11.92
+        ],
+        [
+          61.69,
+          12.25
+        ]
+      ],
+      "hikeNumbers": [
+        "18",
+        "19",
+        "20"
+      ]
+    }
+  ],
+  "layerStatus": {
+    "badeplasser": "awaiting-actor-data",
+    "kanoruter": "awaiting-route-source"
+  },
+  "routeDetail": {
+    "sykkel": {
+      "renderer": "cycling",
+      "mode": "single-route",
+      "returnTo": "previous-view"
+    }
+  },
+  "filters": [
+    {
+      "id": "overnatting",
+      "label": "Overnatting",
+      "categories": [
+        "overnatting"
+      ]
+    },
+    {
+      "id": "spisesteder",
+      "label": "Spisesteder",
+      "categories": [
+        "spisesteder"
+      ]
+    },
+    {
+      "id": "handel",
+      "label": "Handel",
+      "categories": [
+        "handel"
+      ]
+    },
+    {
+      "id": "aktiviteter",
+      "label": "Aktiviteter",
+      "categories": [
+        "aktiviteter"
+      ]
+    },
+    {
+      "id": "attraksjoner",
+      "label": "Attraksjoner",
+      "categories": [
+        "attraksjoner"
+      ]
+    },
+    {
+      "id": "arrangementer",
+      "label": "Arrangementer",
+      "categories": [
+        "arrangementer"
+      ]
+    },
+    {
+      "id": "transport",
+      "label": "Transport",
+      "categories": [
+        "transport"
+      ],
+      "layers": [
+        "anlopssteder"
+      ]
+    },
+    {
+      "id": "fiske",
+      "label": "Fiske",
+      "categories": [
+        "fiske"
+      ],
+      "layers": [
+        "fiskeplasser",
+        "fiskekortomrader"
+      ]
+    },
+    {
+      "id": "sykkelturer",
+      "label": "Sykkelturer",
+      "layers": [
+        "sykkelruter"
+      ]
+    },
+    {
+      "id": "fotturer",
+      "label": "Fotturer",
+      "layers": [
+        "fotturer"
+      ],
+      "includes": [
+        "toppturer"
+      ]
+    },
+    {
+      "id": "kano-bat",
+      "label": "Kano/båt",
+      "layers": [
+        "kanoruter"
+      ],
+      "symbols": [
+        "kano",
+        "baatutleie",
+        "baatutslipp"
+      ]
+    },
+    {
+      "id": "badeplasser",
+      "label": "Badeplasser",
+      "layers": [
+        "badeplasser"
+      ],
+      "symbols": [
+        "bade"
+      ]
+    },
+    {
+      "id": "andre",
+      "label": "Andre",
+      "categories": [
+        "andre"
+      ]
+    }
+  ]
+}
